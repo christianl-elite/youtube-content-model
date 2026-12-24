@@ -1,0 +1,309 @@
+{
+ "video": "Theagenes' statue",
+ "format": "short",
+ "script": "../44-scripts/44.02-theagenes-statue.txt",
+ "concept": {
+  "demand_gap": 3,
+  "sustainable": 4,
+  "hard_to_copy": 3,
+  "packaging_pull": 5
+ },
+ "packages": [
+  {
+   "id": "seabed",
+   "title": "They Brought Back Every Exile but One",
+   "thumbnail": {
+    "idea": "A bronze man stands on the sea floor",
+    "composition": "full figure underwater, light from above",
+    "text": "",
+    "image": "covers/statue-seabed.jpg",
+    "subject_box": [
+     0.25,
+     0.15,
+     0.75,
+     0.8
+    ]
+   },
+   "promise": "A city recalls its exiles and misses the one under the sea.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "This exile was made of bronze"
+    },
+    {
+     "kind": "payoff",
+     "quote": "You have forgotten your great Theagenes"
+    }
+   ],
+   "scores": {
+    "curiosity": 9,
+    "visual_clarity": 7,
+    "synergy": 9,
+    "emotion_stakes": 6,
+    "mobile_readability": 7,
+    "originality": 8,
+    "accuracy": 9
+   },
+   "strengths": [
+    "The title sounds like politics until you see who is missing"
+   ],
+   "weaknesses": [
+    "He looks like a swimmer at phone size"
+   ]
+  },
+  {
+   "id": "toppling",
+   "title": "The Champion Who Killed a Man After Death",
+   "thumbnail": {
+    "idea": "A bronze statue falls on a man holding a whip",
+    "composition": "two figures, diagonal fall, night",
+    "text": "",
+    "image": "covers/statue-toppling.jpg",
+    "subject_box": [
+     0.1,
+     0.15,
+     1,
+     0.9
+    ]
+   },
+   "promise": "A dead champion kills someone.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "This exile was made of bronze"
+    },
+    {
+     "kind": "payoff",
+     "quote": "Until the night it fell on him, and killed him"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 6,
+    "synergy": 6,
+    "emotion_stakes": 8,
+    "mobile_readability": 6,
+    "originality": 7,
+    "accuracy": 9
+   },
+   "strengths": [
+    "A moment before something terrible"
+   ],
+   "weaknesses": [
+    "The man is lost in the dark"
+   ]
+  },
+  {
+   "id": "defendant",
+   "title": "The Defendant Never Said a Word",
+   "thumbnail": {
+    "idea": "A roped bronze statue stands in a beam of light",
+    "composition": "full figure on a plinth, courtroom light",
+    "text": "",
+    "image": "covers/statue-defendant.jpg",
+    "subject_box": [
+     0.25,
+     0.15,
+     0.75,
+     0.83
+    ]
+   },
+   "promise": "A statue stands trial.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "This exile was made of bronze"
+    },
+    {
+     "kind": "payoff",
+     "quote": "His sons took the statue to court. The charge was murder"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 7,
+    "synergy": 8,
+    "emotion_stakes": 6,
+    "mobile_readability": 7,
+    "originality": 6,
+    "accuracy": 9
+   },
+   "strengths": [
+    "The title is a joke with a straight face"
+   ],
+   "weaknesses": [
+    "Seven small channels already use the trial as their title"
+   ]
+  },
+  {
+   "id": "net",
+   "title": "What They Pulled Up Ended the Famine",
+   "thumbnail": {
+    "idea": "A bronze hand rises from the sea through a net",
+    "composition": "giant hand, sunset, low angle",
+    "text": "",
+    "image": "covers/statue-net.jpg",
+    "subject_box": [
+     0.2,
+     0.17,
+     0.7,
+     0.73
+    ]
+   },
+   "promise": "Something from the sea ends a famine.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "This exile was made of bronze"
+    },
+    {
+     "kind": "payoff",
+     "quote": "Then some fishermen pulled in their net... and he was in it"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 8,
+    "synergy": 8,
+    "emotion_stakes": 6,
+    "mobile_readability": 8,
+    "originality": 8,
+    "accuracy": 8
+   },
+   "strengths": [
+    "Strange, simple and readable at any size"
+   ],
+   "weaknesses": [
+    "It gives away the ending"
+   ]
+  },
+  {
+   "id": "empty-base",
+   "title": "Nothing Grew After They Punished Him",
+   "thumbnail": {
+    "idea": "An empty pedestal in a cracked field",
+    "composition": "missing subject, bright day",
+    "text": "",
+    "image": "covers/statue-empty-base.jpg",
+    "subject_box": [
+     0.2,
+     0.27,
+     0.8,
+     0.78
+    ]
+   },
+   "promise": "A punishment is followed by a famine.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "This exile was made of bronze"
+    },
+    {
+     "kind": "payoff",
+     "quote": "And still, nothing grew"
+    }
+   ],
+   "scores": {
+    "curiosity": 7,
+    "visual_clarity": 6,
+    "synergy": 7,
+    "emotion_stakes": 5,
+    "mobile_readability": 6,
+    "originality": 7,
+    "accuracy": 7
+   },
+   "strengths": [
+    "You look for who is missing"
+   ],
+   "weaknesses": [
+    "The broken feet are invented and take a second to read"
+   ]
+  },
+  {
+   "id": "face-seabed",
+   "title": "They Brought Back Every Exile but One",
+   "thumbnail": {
+    "idea": "A bronze face with blank green eyes looks up from the sea floor",
+    "composition": "face close-up underwater",
+    "text": "",
+    "image": "covers/statue-face-seabed.jpg",
+    "subject_box": [
+     0.15,
+     0.15,
+     0.85,
+     0.78
+    ]
+   },
+   "promise": "A city recalls its exiles and misses the one under the sea.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "This exile was made of bronze"
+    },
+    {
+     "kind": "payoff",
+     "quote": "You have forgotten your great Theagenes"
+    }
+   ],
+   "scores": {
+    "curiosity": 9,
+    "visual_clarity": 9,
+    "synergy": 9,
+    "emotion_stakes": 7,
+    "mobile_readability": 9,
+    "originality": 8,
+    "accuracy": 9
+   },
+   "strengths": [
+    "A face at the bottom of the sea explains itself and the title makes it stranger"
+   ],
+   "weaknesses": [
+    "No sign yet that he killed someone"
+   ],
+   "improves": "seabed"
+  },
+  {
+   "id": "toppling-close",
+   "title": "The Champion Who Killed a Man After Death",
+   "thumbnail": {
+    "idea": "The statue fills the frame as the man looks up",
+    "composition": "two figures, tight diagonal",
+    "text": "",
+    "image": "covers/statue-toppling-close.jpg",
+    "subject_box": [
+     0,
+     0.05,
+     0.85,
+     0.95
+    ]
+   },
+   "promise": "A dead champion kills someone.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "This exile was made of bronze"
+    },
+    {
+     "kind": "payoff",
+     "quote": "Until the night it fell on him, and killed him"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 7,
+    "synergy": 6,
+    "emotion_stakes": 8,
+    "mobile_readability": 7,
+    "originality": 7,
+    "accuracy": 9
+   },
+   "strengths": [
+    "You can see both of them and the whip"
+   ],
+   "weaknesses": [
+    "Title and picture tell the same half of the story"
+   ],
+   "improves": "toppling"
+  }
+ ]
+}

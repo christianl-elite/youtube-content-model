@@ -7,7 +7,8 @@ Plans faceless YouTube videos packaging first: research, concept, title and thum
 | `10-instructions/11-brief` | The brief Claude follows, stage by stage |
 | `20-engine/21-packaging` | Research, scoring, thumbnail checks and feedback, with settings in `config.json` |
 | `30-animation/31-never-say-sorry` | Episode one's 3D scenes, captions, sound and edit scripts, plus `covers.py` for covers |
-| `40-data` | Packages, results and research snapshots |
+| `30-animation/34-ancient-history-covers` | Draws the ancient history covers: `node render_covers.js` (needs Playwright) |
+| `40-data` | Packages, results, research snapshots and narration scripts |
 
 ## Commands
 

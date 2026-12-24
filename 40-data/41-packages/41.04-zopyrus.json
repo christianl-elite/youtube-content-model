@@ -1,0 +1,309 @@
+{
+ "video": "Zopyrus at Babylon",
+ "format": "short",
+ "script": "../44-scripts/44.03-zopyrus.txt",
+ "concept": {
+  "demand_gap": 3,
+  "sustainable": 4,
+  "hard_to_copy": 3,
+  "packaging_pull": 4
+ },
+ "packages": [
+  {
+   "id": "bandaged",
+   "title": "He Blamed His King for This",
+   "thumbnail": {
+    "idea": "A bandaged man stares at us",
+    "composition": "face close-up, cold light",
+    "text": "",
+    "image": "covers/nose-bandaged.jpg",
+    "subject_box": [
+     0.17,
+     0.15,
+     0.85,
+     0.85
+    ]
+   },
+   "promise": "A mutilated man has lied about who did it.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "He told Babylon his king did this"
+    },
+    {
+     "kind": "payoff",
+     "quote": "And Zopyrus opened the gates"
+    }
+   ],
+   "scores": {
+    "curiosity": 9,
+    "visual_clarity": 8,
+    "synergy": 9,
+    "emotion_stakes": 8,
+    "mobile_readability": 9,
+    "originality": 7,
+    "accuracy": 9
+   },
+   "strengths": [
+    "\"Blamed\" tells you it is a lie, and the face makes you ask who did it"
+   ],
+   "weaknesses": [
+    "Could be any injured man in any century"
+   ]
+  },
+  {
+   "id": "seven-thousand",
+   "title": "He Let 7,000 of His Own Men Die",
+   "thumbnail": {
+    "idea": "A robed man in a gate looks down on a dark crowd",
+    "composition": "one figure above many",
+    "text": "",
+    "image": "covers/nose-seven-thousand.jpg",
+    "subject_box": [
+     0.3,
+     0.3,
+     0.7,
+     0.7
+    ]
+   },
+   "promise": "A man lets his own side be killed for a reason.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "He told Babylon his king did this"
+    },
+    {
+     "kind": "payoff",
+     "quote": "Seven thousand of his own side... to buy one city's trust"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 6,
+    "synergy": 7,
+    "emotion_stakes": 8,
+    "mobile_readability": 6,
+    "originality": 8,
+    "accuracy": 9
+   },
+   "strengths": [
+    "A number with a moral problem in it"
+   ],
+   "weaknesses": [
+    "He has no face and the crowd is a black block"
+   ]
+  },
+  {
+   "id": "gate",
+   "title": "Babylon Trusted the Wrong Man",
+   "thumbnail": {
+    "idea": "A figure stands at a gate that is just opening",
+    "composition": "building, small figure, light through a gap",
+    "text": "",
+    "image": "covers/nose-gate-ajar.jpg",
+    "subject_box": [
+     0.27,
+     0.27,
+     0.73,
+     0.85
+    ]
+   },
+   "promise": "A city is betrayed from the inside.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "He told Babylon his king did this"
+    },
+    {
+     "kind": "payoff",
+     "quote": "And Zopyrus opened the gates"
+    }
+   ],
+   "scores": {
+    "curiosity": 7,
+    "visual_clarity": 8,
+    "synergy": 6,
+    "emotion_stakes": 7,
+    "mobile_readability": 7,
+    "originality": 6,
+    "accuracy": 9
+   },
+   "strengths": [
+    "The gate is a clear promise of trouble"
+   ],
+   "weaknesses": [
+    "It gives away the betrayal"
+   ]
+  },
+  {
+   "id": "mule",
+   "title": "A Mule Doomed the City of Babylon",
+   "thumbnail": {
+    "idea": "A mule and her foal stand by a blue wall",
+    "composition": "animals side on, sunset",
+    "text": "",
+    "image": "covers/nose-mule.jpg",
+    "subject_box": [
+     0.13,
+     0.22,
+     1,
+     0.8
+    ]
+   },
+   "promise": "A mule giving birth starts the fall of Babylon.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "He told Babylon his king did this"
+    },
+    {
+     "kind": "payoff",
+     "quote": "Then one of Zopyrus's mules gave birth"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 7,
+    "synergy": 8,
+    "emotion_stakes": 5,
+    "mobile_readability": 7,
+    "originality": 8,
+    "accuracy": 8
+   },
+   "strengths": [
+    "Nobody expects the mule"
+   ],
+   "weaknesses": [
+    "It plays as comedy, which the story is not"
+   ]
+  },
+  {
+   "id": "king",
+   "title": "He Won Babylon and Regretted It",
+   "thumbnail": {
+    "idea": "A king covers his face on his throne",
+    "composition": "seated figure, symmetrical",
+    "text": "",
+    "image": "covers/nose-king.jpg",
+    "subject_box": [
+     0.18,
+     0.13,
+     0.82,
+     0.92
+    ]
+   },
+   "promise": "A king wins and wishes he had not paid the price.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "He told Babylon his king did this"
+    },
+    {
+     "kind": "payoff",
+     "quote": "he would rather have Zopyrus whole... than twenty more Babylons"
+    }
+   ],
+   "scores": {
+    "curiosity": 7,
+    "visual_clarity": 8,
+    "synergy": 7,
+    "emotion_stakes": 7,
+    "mobile_readability": 8,
+    "originality": 6,
+    "accuracy": 7
+   },
+   "strengths": [
+    "Victory and grief together"
+   ],
+   "weaknesses": [
+    "It is about the king, who is not the story"
+   ]
+  },
+  {
+   "id": "bandaged-gate",
+   "title": "He Blamed His King for This",
+   "thumbnail": {
+    "idea": "The bandaged man in the heat outside the city",
+    "composition": "face close-up, desert light",
+    "text": "",
+    "image": "covers/nose-bandaged-gate.jpg",
+    "subject_box": [
+     0.17,
+     0.15,
+     0.85,
+     0.85
+    ]
+   },
+   "promise": "A mutilated man has lied about who did it.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "He told Babylon his king did this"
+    },
+    {
+     "kind": "payoff",
+     "quote": "And Zopyrus opened the gates"
+    }
+   ],
+   "scores": {
+    "curiosity": 9,
+    "visual_clarity": 8,
+    "synergy": 9,
+    "emotion_stakes": 8,
+    "mobile_readability": 9,
+    "originality": 8,
+    "accuracy": 9
+   },
+   "strengths": [
+    "The desert light puts him in the ancient world and lifts the bandages off the background"
+   ],
+   "weaknesses": [
+    "The stain may be softened by YouTube if it looks bloodier in the final art"
+   ],
+   "improves": "bandaged"
+  },
+  {
+   "id": "seven-thousand-close",
+   "title": "He Let 7,000 of His Own Men Die",
+   "thumbnail": {
+    "idea": "The bandaged man fills the gate above the crowd",
+    "composition": "one large figure front on above many",
+    "text": "",
+    "image": "covers/nose-seven-thousand-close.jpg",
+    "subject_box": [
+     0.2,
+     0.27,
+     0.8,
+     0.87
+    ]
+   },
+   "promise": "A man lets his own side be killed for a reason.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "He told Babylon his king did this"
+    },
+    {
+     "kind": "payoff",
+     "quote": "Seven thousand of his own side... to buy one city's trust"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 8,
+    "synergy": 8,
+    "emotion_stakes": 8,
+    "mobile_readability": 7,
+    "originality": 8,
+    "accuracy": 9
+   },
+   "strengths": [
+    "Now he has a face and a reason to wonder about it"
+   ],
+   "weaknesses": [
+    "Two ideas at once: the wound and the crowd"
+   ],
+   "improves": "seven-thousand"
+  }
+ ]
+}

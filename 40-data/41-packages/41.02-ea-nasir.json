@@ -1,0 +1,309 @@
+{
+ "video": "Ea-nasir, the copper merchant",
+ "format": "short",
+ "script": "../44-scripts/44.01-ea-nasir.txt",
+ "concept": {
+  "demand_gap": 4,
+  "sustainable": 4,
+  "hard_to_copy": 2,
+  "packaging_pull": 4
+ },
+ "packages": [
+  {
+   "id": "monolith",
+   "title": "He Insulted the Wrong Customer in 1750 BC",
+   "thumbnail": {
+    "idea": "A small merchant stands under a clay letter the size of a building",
+    "composition": "giant object against a tiny person, from behind",
+    "text": "",
+    "image": "covers/copper-monolith.jpg",
+    "subject_box": [
+     0.2,
+     0.17,
+     0.8,
+     0.76
+    ]
+   },
+   "promise": "An insulted customer writes something that never goes away.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "a copper merchant insulted the wrong customer"
+    },
+    {
+     "kind": "payoff",
+     "quote": "What survived... was the complaint"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 7,
+    "synergy": 8,
+    "emotion_stakes": 6,
+    "mobile_readability": 7,
+    "originality": 7,
+    "accuracy": 9
+   },
+   "strengths": [
+    "The title says who, the picture shows how badly it went"
+   ],
+   "weaknesses": [
+    "The man is small, dark and faceless"
+   ]
+  },
+  {
+   "id": "doorway",
+   "title": "The Complaints Were Found in His House",
+   "thumbnail": {
+    "idea": "A merchant in a lit doorway offers a green ingot",
+    "composition": "single figure front on, framed by a door",
+    "text": "",
+    "image": "covers/copper-doorway.jpg",
+    "subject_box": [
+     0.23,
+     0.28,
+     0.77,
+     0.88
+    ]
+   },
+   "promise": "A merchant is caught out by what was in his own home.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "a copper merchant insulted the wrong customer"
+    },
+    {
+     "kind": "payoff",
+     "quote": "The letter was still there. And it was not alone"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 7,
+    "synergy": 6,
+    "emotion_stakes": 5,
+    "mobile_readability": 7,
+    "originality": 6,
+    "accuracy": 9
+   },
+   "strengths": [
+    "The title is a full mystery in seven words"
+   ],
+   "weaknesses": [
+    "The ingot does not read as copper without help"
+   ]
+  },
+  {
+   "id": "stylus",
+   "title": "\"What Do You Take Me For?\"",
+   "thumbnail": {
+    "idea": "A fist drives a reed into wet clay",
+    "composition": "diagonal close-up of a hand",
+    "text": "",
+    "image": "covers/copper-stylus.jpg",
+    "subject_box": [
+     0.45,
+     0.04,
+     1,
+     0.55
+    ]
+   },
+   "promise": "Someone writes a furious letter in clay.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "a copper merchant insulted the wrong customer"
+    },
+    {
+     "kind": "payoff",
+     "quote": "What do you take me for, that you treat somebody like me with such contempt"
+    }
+   ],
+   "scores": {
+    "curiosity": 7,
+    "visual_clarity": 7,
+    "synergy": 8,
+    "emotion_stakes": 6,
+    "mobile_readability": 7,
+    "originality": 8,
+    "accuracy": 9
+   },
+   "strengths": [
+    "A real quote that sounds like today"
+   ],
+   "weaknesses": [
+    "No hint that the story is about a merchant"
+   ]
+  },
+  {
+   "id": "messenger",
+   "title": "His Men Crossed Enemy Land for a Refund",
+   "thumbnail": {
+    "idea": "A lone messenger walks away into the sun with an empty bag",
+    "composition": "single figure from behind, wide desert",
+    "text": "",
+    "image": "covers/copper-messenger.jpg",
+    "subject_box": [
+     0.24,
+     0.28,
+     0.82,
+     0.83
+    ]
+   },
+   "promise": "Men risk their lives for a refund and fail.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "a copper merchant insulted the wrong customer"
+    },
+    {
+     "kind": "payoff",
+     "quote": "They crossed enemy territory... and came back with nothing"
+    }
+   ],
+   "scores": {
+    "curiosity": 7,
+    "visual_clarity": 7,
+    "synergy": 6,
+    "emotion_stakes": 6,
+    "mobile_readability": 7,
+    "originality": 6,
+    "accuracy": 8
+   },
+   "strengths": [
+    "Real danger over an ordinary problem"
+   ],
+   "weaknesses": [
+    "The bag looks like a glove at phone size"
+   ]
+  },
+  {
+   "id": "tombstone",
+   "title": "This Letter Outlived the City",
+   "thumbnail": {
+    "idea": "A clay letter stands like a gravestone in the sand",
+    "composition": "leaning object at night, low angle",
+    "text": "",
+    "image": "covers/copper-tombstone.jpg",
+    "subject_box": [
+     0.3,
+     0.22,
+     0.75,
+     0.76
+    ]
+   },
+   "promise": "A letter survives while everything around it is lost.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "a copper merchant insulted the wrong customer"
+    },
+    {
+     "kind": "payoff",
+     "quote": "What survived... was the complaint"
+    }
+   ],
+   "scores": {
+    "curiosity": 6,
+    "visual_clarity": 8,
+    "synergy": 6,
+    "emotion_stakes": 4,
+    "mobile_readability": 8,
+    "originality": 7,
+    "accuracy": 9
+   },
+   "strengths": [
+    "Clean, simple shape"
+   ],
+   "weaknesses": [
+    "Nobody in the picture has anything to lose"
+   ]
+  },
+  {
+   "id": "monolith-close",
+   "title": "He Insulted the Wrong Customer in 1750 BC",
+   "thumbnail": {
+    "idea": "The merchant in red faces us with the giant letter looming behind",
+    "composition": "merchant front on, giant object close behind",
+    "text": "",
+    "image": "covers/copper-monolith-close.jpg",
+    "subject_box": [
+     0.08,
+     0.08,
+     0.92,
+     0.84
+    ]
+   },
+   "promise": "An insulted customer writes something that never goes away.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "a copper merchant insulted the wrong customer"
+    },
+    {
+     "kind": "payoff",
+     "quote": "What survived... was the complaint"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 8,
+    "synergy": 9,
+    "emotion_stakes": 7,
+    "mobile_readability": 8,
+    "originality": 7,
+    "accuracy": 9
+   },
+   "strengths": [
+    "A face, a color and a threat that all read at phone size"
+   ],
+   "weaknesses": [
+    "The writing means nothing to people who have not seen cuneiform"
+   ],
+   "improves": "monolith"
+  },
+  {
+   "id": "stylus-close",
+   "title": "\"What Do You Take Me For?\"",
+   "thumbnail": {
+    "idea": "The clay cracks under the reed",
+    "composition": "extreme close-up of a hand",
+    "text": "",
+    "image": "covers/copper-stylus-close.jpg",
+    "subject_box": [
+     0.4,
+     0,
+     1,
+     0.62
+    ]
+   },
+   "promise": "Someone writes a furious letter in clay.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "a copper merchant insulted the wrong customer"
+    },
+    {
+     "kind": "payoff",
+     "quote": "What do you take me for, that you treat somebody like me with such contempt"
+    }
+   ],
+   "scores": {
+    "curiosity": 7,
+    "visual_clarity": 8,
+    "synergy": 8,
+    "emotion_stakes": 7,
+    "mobile_readability": 8,
+    "originality": 8,
+    "accuracy": 9
+   },
+   "strengths": [
+    "The cracks show the anger"
+   ],
+   "weaknesses": [
+    "Still no merchant"
+   ],
+   "improves": "stylus"
+  }
+ ]
+}
