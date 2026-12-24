@@ -1,0 +1,17 @@
+{
+  "_about": "Every number here is a starting hypothesis, not a proven predictor. feedback.py learn changes only package_weights, slowly, from your own results.",
+  "package_weights": {"curiosity": 25, "visual_clarity": 20, "synergy": 15, "emotion_stakes": 15, "mobile_readability": 10, "originality": 10, "accuracy": 5},
+  "package_rules": {"min_concepts": 5, "min_score": 70, "min_accuracy": 7, "max_title_chars": 60, "max_title_similarity": 0.5, "max_text_title_overlap": 0.5, "failed_check_cap": 4,
+    "generic_phrases": ["you won't believe", "must watch", "gone wrong", "watch till the end", "insane", "epic", "ultimate", "everything you need to know"]},
+  "concept_rules": {"criteria": ["demand_gap", "sustainable", "hard_to_copy", "packaging_pull"], "pursue_at": 14},
+  "thumbnail": {
+    "short": {"mobile_width": 120, "min_subject_share": 0.2, "avoid_bottom": 0.2},
+    "long": {"mobile_width": 168, "min_subject_share": 0.2, "avoid_bottom": 0.12},
+    "min_separation": 12, "max_clutter": 0.15, "max_center_offset": 0.25, "max_words": 4, "min_text_px": 10
+  },
+  "promise": {"short": {"setup_by_seconds": 3}, "long": {"setup_by_seconds": 30}},
+  "research": {"neighbors": 10, "min_neighbors": 5, "breakout_at": 3, "underperform_at": 0.7, "similar_title": 0.2, "crowded_share_under_1000": 0.6, "min_group_for_traits": 8},
+  "feedback": {"min_impressions": 1000, "min_baseline_videos": 5, "low_vs_median": 0.7, "high_vs_median": 1.2,
+    "starting": {"ctr": 3, "good_ctr": 5, "retention_30s": 50, "viewed_rate": 60, "avg_percent_viewed": {"short": 70, "long": 35}},
+    "learn_min_videos": 10, "learn_shrink": 20, "learn_max_step": 0.1}
+}

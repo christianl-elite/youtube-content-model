@@ -1,0 +1,364 @@
+{
+ "video": "Never say sorry, episode one",
+ "format": "short",
+ "script": "../../30-animation/31-never-say-sorry/timing.json",
+ "concept": {
+  "demand_gap": 3,
+  "sustainable": 4,
+  "hard_to_copy": 4,
+  "packaging_pull": 4
+ },
+ "packages": [
+  {
+   "id": "crushed-hat",
+   "title": "The One Word You Can't Say in This Town",
+   "thumbnail": {
+    "idea": "A pelican lands on a boy's head and crushes his hat",
+    "composition": "single character, front on, reaction to an impact",
+    "text": "",
+    "image": "covers/crushed-hat.png",
+    "subject_box": [
+     0.13,
+     0.2,
+     0.9,
+     1
+    ]
+   },
+   "promise": "Saying a forbidden word makes pelicans fall on people.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "every time you say sorry, a pelican appears"
+    },
+    {
+     "kind": "payoff",
+     "quote": "Then a breakup song came on the radio... and the chorus was the S word"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 8,
+    "synergy": 8,
+    "emotion_stakes": 6,
+    "mobile_readability": 8,
+    "originality": 7,
+    "accuracy": 9
+   },
+   "strengths": [
+    "The picture shows a consequence and the title withholds the cause",
+    "The first line of the episode answers the click within three seconds"
+   ],
+   "weaknesses": [
+    "The stakes look small: one bird, one hat",
+    "Two beaks and a hat stacked together take a moment to read"
+   ]
+  },
+  {
+   "id": "buried-town",
+   "title": "Our New Neighbor Is Too Polite",
+   "thumbnail": {
+    "idea": "A cheerful girl waves from a town buried in pelicans",
+    "composition": "small figure in a crowd, high angle",
+    "text": "",
+    "image": "covers/buried-town.png",
+    "subject_box": [
+     0.28,
+     0.36,
+     0.76,
+     0.65
+    ]
+   },
+   "promise": "One polite newcomer fills a town with pelicans.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "every time you say sorry, a pelican appears"
+    },
+    {
+     "kind": "payoff",
+     "quote": "Now you couldn't see the town... just beaks"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 6,
+    "synergy": 9,
+    "emotion_stakes": 7,
+    "mobile_readability": 5,
+    "originality": 8,
+    "accuracy": 9
+   },
+   "strengths": [
+    "Cheerful girl, total disaster: the contrast is the joke",
+    "Politeness causing harm is an odd idea that needs explaining"
+   ],
+   "weaknesses": [
+    "The girl is small and shares colors with the crowd",
+    "At phone size it reads as texture first"
+   ]
+  },
+  {
+   "id": "swallowed",
+   "title": "Our Teacher Apologized 30 Times. Martin Paid.",
+   "thumbnail": {
+    "idea": "A boy is stuck in a pelican's giant beak and seems fine with it",
+    "composition": "two shapes merged, side on, plain room",
+    "text": "",
+    "image": "covers/swallowed.png",
+    "subject_box": [
+     0.05,
+     0.33,
+     0.8,
+     0.79
+    ]
+   },
+   "promise": "A teacher's apologies get a boy named Martin swallowed.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "At school, our teacher lost our tests"
+    },
+    {
+     "kind": "payoff",
+     "quote": "and Martin"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 7,
+    "synergy": 8,
+    "emotion_stakes": 6,
+    "mobile_readability": 7,
+    "originality": 9,
+    "accuracy": 9
+   },
+   "strengths": [
+    "A boy inside a beak needs no title to be interesting",
+    "A number with a victim"
+   ],
+   "weaknesses": [
+    "It is a side joke, not the story, and arrives late",
+    "His face is calm, so nothing seems at stake"
+   ]
+  },
+  {
+   "id": "villain-ear",
+   "title": "She Hasn't Said Sorry in 40 Years",
+   "thumbnail": {
+    "idea": "A stern woman leans in with a hand to her ear",
+    "composition": "villain portrait, cold light",
+    "text": "",
+    "image": "covers/villain-ear.png",
+    "subject_box": [
+     0.15,
+     0.22,
+     1,
+     1
+    ]
+   },
+   "promise": "A woman who never apologizes is about to be tricked into it.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "Gilda Brine"
+    },
+    {
+     "kind": "payoff",
+     "quote": "Gilda leaned in. Sorry?"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 6,
+    "synergy": 7,
+    "emotion_stakes": 7,
+    "mobile_readability": 7,
+    "originality": 7,
+    "accuracy": 9
+   },
+   "strengths": [
+    "Clear person, clear habit, and you expect it to break"
+   ],
+   "weaknesses": [
+    "No sign of the pelican world",
+    "Her coat matches the building behind her"
+   ]
+  },
+  {
+   "id": "giant-egg",
+   "title": "Forty Years of Sorrys Landed at Once",
+   "thumbnail": {
+    "idea": "An eye opens inside a cracked egg bigger than a girl",
+    "composition": "giant object against a tiny person, low angle",
+    "text": "",
+    "image": "covers/giant-egg.png",
+    "subject_box": [
+     0.02,
+     0.03,
+     1,
+     0.9
+    ]
+   },
+   "promise": "Decades of skipped apologies arrive as one giant egg.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "Then the sky went dark"
+    },
+    {
+     "kind": "payoff",
+     "quote": "One giant egg landed on the fish shop"
+    }
+   ],
+   "scores": {
+    "curiosity": 9,
+    "visual_clarity": 9,
+    "synergy": 7,
+    "emotion_stakes": 7,
+    "mobile_readability": 9,
+    "originality": 9,
+    "accuracy": 8
+   },
+   "strengths": [
+    "The strongest single picture: a huge eye looking back",
+    "Reads in a glance at phone size"
+   ],
+   "weaknesses": [
+    "It gives away the cliffhanger",
+    "Nothing in the opening leads to an egg"
+   ]
+  },
+  {
+   "id": "crushed-hat-2",
+   "title": "Say Sorry Here and This Happens",
+   "thumbnail": {
+    "idea": "A pelican lands on a boy's head and crushes his hat",
+    "composition": "single character, front on, reaction to an impact",
+    "text": "",
+    "image": "covers/crushed-hat.png",
+    "subject_box": [
+     0.13,
+     0.2,
+     0.9,
+     1
+    ]
+   },
+   "promise": "Saying sorry makes pelicans fall on people.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "every time you say sorry, a pelican appears"
+    },
+    {
+     "kind": "payoff",
+     "quote": "Now you couldn't see the town... just beaks"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 8,
+    "synergy": 9,
+    "emotion_stakes": 6,
+    "mobile_readability": 8,
+    "originality": 8,
+    "accuracy": 10
+   },
+   "strengths": [
+    "Names an innocent word, so the result is stranger",
+    "Matches the first spoken line almost exactly"
+   ],
+   "weaknesses": [
+    "Still one bird, so the scale of the disaster is hidden"
+   ],
+   "improves": "crushed-hat"
+  },
+  {
+   "id": "buried-close",
+   "title": "One Polite Girl Buried Our Whole Town",
+   "thumbnail": {
+    "idea": "The same girl, twice as large, still waving from the pile",
+    "composition": "large figure rising out of a crowd",
+    "text": "",
+    "image": "covers/buried-close.png",
+    "subject_box": [
+     0.2,
+     0.24,
+     0.95,
+     0.7
+    ]
+   },
+   "promise": "One polite newcomer fills a town with pelicans.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "every time you say sorry, a pelican appears"
+    },
+    {
+     "kind": "payoff",
+     "quote": "Now you couldn't see the town... just beaks"
+    }
+   ],
+   "scores": {
+    "curiosity": 9,
+    "visual_clarity": 8,
+    "synergy": 9,
+    "emotion_stakes": 8,
+    "mobile_readability": 8,
+    "originality": 8,
+    "accuracy": 9
+   },
+   "strengths": [
+    "Fixes the size problem: her face now leads",
+    "The title makes a good quality the cause of a disaster"
+   ],
+   "weaknesses": [
+    "Pelicans are cropped, so a few read as peach shapes"
+   ],
+   "improves": "buried-town"
+  },
+  {
+   "id": "swallowed-2",
+   "title": "Our Teacher Said Sorry and Martin Vanished",
+   "thumbnail": {
+    "idea": "A boy throws up his arms as a pelican's beak closes around him",
+    "composition": "two shapes merged, side on, plain room",
+    "text": "",
+    "image": "covers/swallowed-close.png",
+    "subject_box": [
+     0.02,
+     0.25,
+     0.92,
+     0.86
+    ]
+   },
+   "promise": "A teacher's apologies get a boy named Martin swallowed.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "At school, our teacher lost our tests"
+    },
+    {
+     "kind": "payoff",
+     "quote": "and Martin"
+    }
+   ],
+   "scores": {
+    "curiosity": 9,
+    "visual_clarity": 8,
+    "synergy": 8,
+    "emotion_stakes": 8,
+    "mobile_readability": 8,
+    "originality": 9,
+    "accuracy": 9
+   },
+   "strengths": [
+    "His panic puts something at stake",
+    "Two ordinary facts with a missing link between them"
+   ],
+   "weaknesses": [
+    "Still arrives 40 seconds in, so it suits its own short better than this one"
+   ],
+   "improves": "swallowed"
+  }
+ ]
+}

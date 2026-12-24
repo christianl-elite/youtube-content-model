@@ -1,0 +1,50 @@
+{
+ "video": "Never say sorry, as delivered on 22 December 2026",
+ "format": "short",
+ "script": "../../30-animation/31-never-say-sorry/timing.json",
+ "packages": [
+  {
+   "id": "published",
+   "title": "In This Town, Never Say Sorry",
+   "thumbnail": {
+    "idea": "No cover was made, so this is the video's first frame",
+    "composition": "empty street",
+    "text": "",
+    "image": "covers/no-cover-first-frame.png",
+    "subject_box": [
+     0,
+     0.58,
+     0.07,
+     0.76
+    ]
+   },
+   "promise": "A town where sorry is forbidden.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "every time you say sorry, a pelican appears"
+    },
+    {
+     "kind": "payoff",
+     "quote": "Now you couldn't see the town... just beaks"
+    }
+   ],
+   "scores": {
+    "curiosity": 6,
+    "visual_clarity": 2,
+    "synergy": 3,
+    "emotion_stakes": 3,
+    "mobile_readability": 2,
+    "originality": 5,
+    "accuracy": 10
+   },
+   "strengths": [
+    "Accurate, and the first line backs it up"
+   ],
+   "weaknesses": [
+    "The hero is a sliver at the left edge",
+    "An empty street shows nothing happening"
+   ]
+  }
+ ]
+}
