@@ -14,7 +14,7 @@ Plans faceless YouTube videos packaging first: research, concept, title and thum
 Run these in `20-engine/21-packaging`. They need Python 3.10+, `pillow`, `numpy` and, for research, `yt-dlp`. There are no paid services or keys.
 
 ```
-python research.py scan ../../40-data/43-research/43.03-topic.json "phrase" --shorts
+python research.py scan ../../40-data/43-research/43.04-topic.json "phrase" --shorts
 python packaging.py rank ../../40-data/41-packages/41.01-never-say-sorry.json
 python packaging.py select ../../40-data/41-packages/41.01-never-say-sorry.json
 python packaging.py promise ../../40-data/41-packages/41.01-never-say-sorry.json crushed-hat
