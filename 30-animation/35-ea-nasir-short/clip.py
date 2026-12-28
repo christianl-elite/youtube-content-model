@@ -5,6 +5,8 @@ import cv2
 from cuts import cuts
 import tween
 
+cv2.utils.logging.setLogLevel(2)  # a missing drawn picture is normal here
+
 
 def part(job):
     base, step, k, frames = job; A = tween.load(f"{base}-{k:03d}"); B = tween.load(f"{base}-{k + step:03d}") if any(f > k for f in frames) else A

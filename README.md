@@ -45,12 +45,16 @@ Run in `30-animation/35-ea-nasir-short`, with the body data from the section abo
 python narration.py MODEL_DIR        # guide voice and timing.json; skip it when you use a recording
 python shots.py                      # cuts and number of pictures to render
 python render.py KEYS                # every key picture; add shot ids to do part of the film, --still for one test picture per shot
+for s in "06a 0-71" "06b 0-60" "07 0-70" "09b 6-33"; do set -- $s; python render.py KEYS $1 --extra=$2; done  # fast movement: every picture drawn
+python render.py KEYS --moves        # depth and movement for the pictures in between
 python clip.py KEYS CLIPS            # fills in 30 pictures a second, one clip per shot
 python sound.py mix.wav
 python compose.py CLIPS mix.wav ea-nasir.mp4
 ```
 
-Only every second to sixth picture is rendered. `tween.py` moves each pixel along the movement Blender reports to make the ones between.
+Only every second to sixth picture is rendered. `tween.py` moves each pixel along the movement Blender reports to make the ones between. `worker.sh CLIPS shot...` sets up a fresh Linux machine and does its share, so shots can be split over machines.
+
+To use your own recording, replace `voice.wav` and put the start and end of each phrase in `timing.json`. The cuts and captions follow; shots that became longer need `render.py` again.
 
 ## Not in Git
 
