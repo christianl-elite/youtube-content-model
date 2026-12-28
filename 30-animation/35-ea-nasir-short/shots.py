@@ -400,7 +400,7 @@ def s11b(D):
     from mathutils import noise
     n = 240; g = np.linspace(-4.2, 4.2, n); X, Y = np.meshgrid(g, g); N_ = np.array([[noise.fractal(Vector((x * .8, y * .8, 4)), 1, 2, 5) for x in g] for y in g])
     lo = np.where((np.abs(X) < 2.75) & (np.abs(Y) < 2.65), -.35, .98 - .12 * N_); k = np.hanning(17); k /= k.sum(); lo = np.apply_along_axis(np.convolve, 0, np.apply_along_axis(np.convolve, 1, lo, k, "same"), k, "same"); edge = np.maximum(np.abs(X), np.abs(Y)) > 3.4; lo[edge] = (.98 - .12 * N_)[edge]
-    hi = 1.22 + .10 * N_; q = np.arange(n * n).reshape(n, n); o = mesh("sand", np.stack([X, Y, hi], -1).reshape(-1, 3), np.stack([q[:-1, :-1], q[:-1, 1:], q[1:, 1:], q[1:, :-1]], -1).reshape(-1, 4), sand((.52, .35, .20)))
+    hi = 1.22 + .10 * N_; Y[0] -= 2; q = np.arange(n * n).reshape(n, n); o = mesh("sand", np.stack([X, Y, hi], -1).reshape(-1, 3), np.stack([q[:-1, :-1], q[:-1, 1:], q[1:, 1:], q[1:, :-1]], -1).reshape(-1, 4), sand((.52, .35, .20)))  # the near row is pulled back so the ground fills the first frames
     o.shape_key_add(name="base"); late = .5 + .5 * np.sin(X * 1.1 + 1) * np.cos(Y * .9)
     for i in range(6):  # the sand sinks unevenly, like water leaving a basin
         s = np.clip((i + 1) / 6 * 1.7 - .7 * late, 0, 1); s = s * s * (3 - 2 * s); z = hi * (1 - s) + np.minimum(lo, hi) * s

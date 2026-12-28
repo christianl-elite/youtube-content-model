@@ -45,7 +45,7 @@ Run in `30-animation/35-ea-nasir-short`, with the body data from the section abo
 python narration.py MODEL_DIR        # guide voice and timing.json; skip it when you use a recording
 python shots.py                      # cuts and number of pictures to render
 python render.py KEYS                # every key picture; add shot ids to do part of the film, --still for one test picture per shot
-for s in "06a 0-71" "06b 0-60" "07 0-70" "09b 6-33"; do set -- $s; python render.py KEYS $1 --extra=$2; done  # fast movement: every picture drawn
+for s in "06a 0-71" "06b 0-60" "07 0-70" "09b 6-33" "11b 0-92"; do set -- $s; python render.py KEYS $1 --extra=$2; done  # fast movement: every picture drawn
 python render.py KEYS --moves        # depth and movement for the pictures in between
 python clip.py KEYS CLIPS            # fills in 30 pictures a second, one clip per shot
 python sound.py mix.wav
