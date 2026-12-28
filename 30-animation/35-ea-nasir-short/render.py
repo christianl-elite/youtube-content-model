@@ -34,9 +34,7 @@ if __name__ == "__main__":
     for j, (sid, start, end, fn, step) in enumerate(shots.plan()):
         if a[1:] and sid not in a[1:]: continue
         motion.STEP[0] = step; count = end - start; keys = list(range(0, count + step - 1, step))
-        todo = [k for k in keys if not (out / f"{sid}-{k:03d}.png").exists()]
-        if still: todo = [keys[len(keys) * 6 // 10]]
-        else: todo = todo[i::n]
+        todo = [keys[len(keys) * 6 // 10]] if still else [k for k in keys[i::n] if not (out / f"{sid}-{k:03d}.png").exists()]
         if not todo: continue
         t0 = time.time(); reset(); fn(count / 30); s = setup(still); t1 = time.time()
         for k in todo:
