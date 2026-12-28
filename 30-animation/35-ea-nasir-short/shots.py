@@ -101,7 +101,7 @@ def boat(at, turn, s=1, load=True, crew=1):
         c = copper()
         for i, (x, y, z) in enumerate(((-.5, -.15, .12), (-.2, .1, .13), (.1, -.12, .12), (-.35, .0, .24), (.0, .02, .25), (.45, .1, .12))): made.append(ingot((x, y, z), c, 1.5, i))
     for i in range(crew):
-        f = robed(LEAN, {**STAND, "neck01": (6, 0, 0)}, ((.16, .10, .06), (.10, .08, .07))[i % 2], 0).move((-1.2 + 2.2 * i, 0, .02), math.pi / 2 * (1 - 2 * i)); made.append(f.root)
+        f = robed(LEAN, {**STAND, "neck01": (6, 0, 0)}, ((.16, .10, .06), (.10, .08, .07))[i % 2], 0).move((-1.2 + 2.2 * i, 0, .2), math.pi / 2 * (1 - 2 * i)); made.append(f.root)
     for o in made: o.parent = e
     e.location, e.rotation_euler, e.scale = at, (0, 0, turn), (s,) * 3
     return e
@@ -168,7 +168,7 @@ def s02a(D):
 
 
 def s02b(D):
-    city(); boat((.35, 5.6, .0), .10, 1.0, True, 2); c = copper()
+    city(); boat((.35, 5.6, .0), .10, 1.0, True, 0); c = copper()
     for i, (x, y, z) in enumerate(((-.5, 7.6, .4), (-.15, 7.62, .4), (.22, 7.6, .4), (-.32, 7.6, .52), (.05, 7.6, .52))): ingot((x, y, z), c, 1.35, i)
     light("AREA", (-2.4, 2.6, 2.6), (.2, 5.6, .5), 200, (1, .66, .38), 1.2)
     cam(D, ((-.9, 2.0, 1.55), (.15, 5.8, .75)), ((-.45, 2.4, 1.45), (.15, 5.8, .75)), 38, (.2, 5.5, .5), 5)
