@@ -385,14 +385,14 @@ def s11a(D):
 
 def house(m):
     """Low excavated mudbrick rooms seen from above: (size, place) walls."""
-    for (w, d), (x, y) in (((5.2, .42), (0, 2.3)), ((.42, 4.6), (-2.4, 0)), ((.42, 4.6), (2.4, 0)), ((1.5, .42), (-1.65, -2.2)), ((2.1, .42), (1.35, -2.2)), ((.36, 1.9), (.45, 1.25)), ((1.4, .36), (1.5, -.35))):
-        n, r = max(1, round(w / .34)), max(1, round(d / .34)); core = plaster((.25, .16, .095)); box((w * .97, d * .93, .78), (x, y, .39), core, 0)
+    for wall, ((w, d), (x, y)) in enumerate((((5.2, .42), (0, 2.3)), ((.42, 4.6), (-2.4, 0)), ((.42, 4.6), (2.4, 0)), ((1.5, .42), (-1.65, -2.2)), ((2.1, .42), (1.35, -2.2)), ((.36, 1.9), (.45, 1.25)), ((1.4, .36), (1.5, -.35)))):
+        n, r = max(1, round(w / .34)), max(1, round(d / .34)); core = plaster((.25, .16, .095)); box((w * .97, d * .93, .78), (x, y, .39 - .003 * wall), core, 0)  # two tops at one height would turn black where walls meet
         for k in range(11):  # courses overlap by half a brick along the wall
             for i in range(n + (k % 2 if w > d else 0)):
                 for j in range(r + (k % 2 if d >= w else 0)):
                     if k > 7 and RNG.random() < (k - 7) * .20: continue
                     u, v = (i + .5 - .5 * (k % 2 and w > d)) / n, (j + .5 - .5 * (k % 2 and d >= w)) / r
-                    o = box((w / n * .965, d / r * .965, .092), (x - w / 2 + u * w + RNG.normal(0, .008), y - d / 2 + v * d + RNG.normal(0, .008), k * .1 + .05), m, .014, 2); o.rotation_euler = (0, 0, RNG.normal(0, .02))
+                    o = box((w / n * .965, d / r * .965, .092), (x - w / 2 + u * w + RNG.normal(0, .008), y - d / 2 + v * d + RNG.normal(0, .008), k * .1 + .05 - .003 * wall), m, .014, 2); o.rotation_euler = (0, 0, RNG.normal(0, .02))
 
 
 def s11b(D):
