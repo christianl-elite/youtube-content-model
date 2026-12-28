@@ -8,14 +8,15 @@ import tween
 
 def part(job):
     base, step, k, frames = job; A = tween.load(f"{base}-{k:03d}"); B = tween.load(f"{base}-{k + step:03d}") if any(f > k for f in frames) else A
-    return [(tween.between(A, B, (f - k) / step)[..., ::-1] * 255 + .5).astype("u1").tobytes() for f in frames]
+    drawn = {f: cv2.imread(f"{base}-{f:03d}x.png", cv2.IMREAD_UNCHANGED) for f in frames}  # pictures from render.py --extra
+    return [((tween.between(A, B, (f - k) / step) if drawn[f] is None else drawn[f] / 65535)[..., ::-1] * 255 + .5).astype("u1").tobytes() for f in frames]
 
 
 if __name__ == "__main__":
     keys, out = map(pathlib.Path, sys.argv[1:3]); out.mkdir(parents=True, exist_ok=True)
     for sid, a, b in cuts():
         if sys.argv[3:] and sid not in sys.argv[3:] or (out / f"{sid}.mp4").exists(): continue
-        have = sorted(int(p.stem.split("-")[1]) for p in keys.glob(f"{sid}-*.png"))
+        have = sorted(int(p.stem.split("-")[1]) for p in keys.glob(f"{sid}-???.png"))
         if len(have) < 2: print("no keys for", sid); continue
         step = have[1] - have[0]; assert have == list(range(0, b - a + step - 1, step)), f"{sid} has missing keys"
         jobs = [(str(keys / sid), step, k, [f for f in range(k, k + step) if f < b - a]) for k in have if k < b - a]

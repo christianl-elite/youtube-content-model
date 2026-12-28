@@ -1,7 +1,7 @@
-"""python render.py OUTDIR [shot...] [--still] [--moves] [--mod=i/n]: renders the key pictures of each shot. Finished keys are skipped.
+"""python render.py OUTDIR [shot...] [--still] [--moves] [--mod=i/n] [--extra=a-b]: renders the key pictures of each shot. Finished keys are skipped.
 
 Each key is a graded KEY.png. --moves writes KEY.m.exr instead, a quick pass with everything in focus that holds depth and movement;
-clip.py needs both. --still renders one small middle picture per shot.
+clip.py needs both. --extra=a-b draws every video frame from a to b that is not a key, for movement too close or too fast to fill in. --still renders one small middle picture per shot.
 """
 import json, os, pathlib, sys, time
 import bpy
@@ -33,17 +33,18 @@ def save(base, moves):
 if __name__ == "__main__":
     a = [x for x in sys.argv[1:] if x[:2] != "--"]; still, moves = "--still" in sys.argv, "--moves" in sys.argv
     i, n = ([int(q) for x in sys.argv if x[:6] == "--mod=" for q in x[6:].split("/")] or (0, 1))
+    extra = [range(int(q[0]), int(q[1]) + 1) for x in sys.argv if x[:8] == "--extra=" for q in [x[8:].split("-")]]
     out = pathlib.Path(a[0]); out.mkdir(parents=True, exist_ok=True)
     for j, (sid, start, end, fn, step) in enumerate(shots.plan()):
         if a[1:] and sid not in a[1:]: continue
-        motion.STEP[0] = step; count = end - start; keys = list(range(0, count + step - 1, step))
-        todo = [keys[len(keys) * 6 // 10]] if still else [k for k in keys[i::n] if not (out / f"{sid}-{k:03d}{'.m.exr' if moves else '.png'}").exists()]
+        motion.STEP[0] = step; count = end - start; keys = [f for f in extra[0] if f % step] if extra else list(range(0, count + step - 1, step))
+        todo = [keys[len(keys) * 6 // 10]] if still else [k for k in keys[i::n] if not (out / f"{sid}-{k:03d}{'x.png' if extra else '.m.exr' if moves else '.png'}").exists()]
         if not todo: continue
         t0 = time.time(); reset(); fn(count / 30); s = setup(still); t1 = time.time()
         if moves: s.cycles.samples, s.cycles.use_denoising, s.camera.data.dof.use_dof = 1, False, False
         for k in todo:
-            s.frame_set(k // step); bpy.ops.render.render()
-            base = str(out / (sid if still else f"{sid}-{k:03d}"))
+            s.frame_set(k // step, subframe=k % step / step); bpy.ops.render.render()
+            base = str(out / (sid if still else f"{sid}-{k:03d}{'x' if extra else ''}"))
             if still:
                 f = s.render.image_settings; f.file_format, f.quality = "JPEG", 92; bpy.data.images["Render Result"].save_render(base + ".jpg")
             else: save(base, moves)
