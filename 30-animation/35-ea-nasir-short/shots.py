@@ -144,7 +144,9 @@ def walker(D, color, at, heading, speed=1.15, scale=1, phase=0, build=None, extr
     n = int(D / .27) + 3; cyc = [stride(1, 0, extra), stride(0, 1, extra), stride(-1, 0, extra), stride(0, -1, extra)]
     f = moving(build or (lambda p: robed(LEAN, p, color, 0)), [cyc[(i + phase) % 4] for i in range(n)], [i * .27 for i in range(n)])
     f.move(at, heading, scale); d = Vector((math.sin(heading), -math.cos(heading), 0)) * speed * scale; p = Vector(at)
-    key(f.root, "location", [(i * .27, p + d * i * .27 + Vector((0, 0, .025 * scale * ((i + phase) % 2)))) for i in range(n)])
+    g = bpy.data.objects["ground"]; land = BVHTree.FromObject(g, bpy.context.evaluated_depsgraph_get()); steps = [p + d * i * .27 for i in range(n)]
+    for i, q in enumerate(steps): q.z = land.ray_cast(q - g.location + Vector((0, 0, 9)), Vector((0, 0, -1)))[0].z + g.location.z - .03 + .025 * scale * ((i + phase) % 2)  # feet on the sand
+    key(f.root, "location", list(zip([i * .27 for i in range(n)], steps)))
     return f
 
 
@@ -269,7 +271,7 @@ def s06c(D):
     for o in [*old.children, old]: bpy.data.objects.remove(o)
     grip = H.curl(H.shape(LEAN), "R", (60, 65, 40), (10, 20, 20)) | {"neck01": (16, 0, 0), "spine03": (5, 0, 0)}
     f = walker(D, None, (0, 0, 0), math.pi, .8, 1, 0, lambda p: robed(LEAN, p, (.16, .11, .075), 0, reach=(("R", (-3.4, 1.4, .8), (-1, -.4, -.5)),)), grip)
-    bpy.context.scene.frame_set(0); bpy.context.view_layer.update(); s.parent = f.root; s.matrix_parent_inverse = f.root.matrix_world.inverted()
+    s.parent = f.root; s.matrix_parent_inverse = Matrix.Rotation(math.pi, 4, "Z").inverted()
     cam(D, ((.45, -2.7, .85), (.2, 0, .95)), ((.15, -2.1, .75), (.12, 1.6, 1.0)), 37, (0, .8, 1), 5)
 
 
@@ -283,7 +285,7 @@ def hand_scene(D, presses, a, b, lens=52, seed=9):
     n = Vector(t.data.vertices[0].co)
     def spot(q):
         y, x = (q[0] + q[1]) / 2, (q[2] + q[3]) / 2; return t.matrix_world @ t.data.vertices[int(y) * 640 + int(x)].co
-    P = [spot(q) for q in S[first:first + len(presses)]]; before = set(bpy.context.scene.objects); f = writer(P[0]); out = Vector((.25, -.55, .75)).normalized()
+    P = [spot(q) for q in S[first:first + len(presses)]]; before = set(bpy.context.scene.objects); f = writer(P[0]); bpy.data.materials["robe"].node_tree.nodes["Bump"].inputs["Strength"].default_value = .08; out = Vector((.25, -.55, .75)).normalized()
     new = [o for o in bpy.context.scene.objects if o not in before and o.parent is None]; M0 = [o.matrix_world.copy() for o in new]; K = []
     for i, (p, at) in enumerate(zip(P, presses)): K += [(max(at - .16, 0), p + out * .045), (at + .02, p - out * .004), (at + .12, p), (at + .24, p + out * .045)]
     for o, m in zip(new, M0):
