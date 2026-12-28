@@ -4,20 +4,22 @@ import cv2, numpy as np, OpenEXR
 
 def load(base):
     c = {}
-    for p in OpenEXR.File(base + ".exr").parts: c.update({n.split(".", 1)[1]: x.pixels for n, x in p.channels.items()})
+    for p in OpenEXR.File(base + ".m.exr").parts: c.update({n.split(".", 1)[1]: x.pixels for n, x in p.channels.items()})
     im = cv2.imread(base + ".png", cv2.IMREAD_UNCHANGED).astype("f4") / 65535
+    c = {n: cv2.medianBlur(q, 3) for n, q in c.items() if q.ndim == 2}
     back, ahead = np.dstack([c["Vector.X"], -c["Vector.Y"]]), np.dstack([-c["Vector.Z"], c["Vector.W"]])
     return im, *grow(c["Depth.Z"], back, ahead)
 
 
-def grow(z, *flows):
+def grow(z, *flows, reach=6):
     """Soft edge pixels follow the nearer thing: each pixel takes depth and movement from its closest-to-camera neighbour."""
-    near, out = z.copy(), [f.copy() for f in flows]
-    for dy in (-1, 0, 1):
-        for dx in (-1, 0, 1):
+    for _ in range(reach):  # wide enough for edges that are out of focus
+        near, out = z.copy(), [f.copy() for f in flows]
+        for dy, dx in ((0, 1), (0, -1), (1, 0), (-1, 0), (1, 1), (-1, -1), (1, -1), (-1, 1)):
             q = np.roll(z, (dy, dx), (0, 1)); m = q < near * .97; near[m] = q[m]
             for o, f in zip(out, flows): o[m] = np.roll(f, (dy, dx), (0, 1))[m]
-    return near, *out
+        z, flows = near, out
+    return z, *flows
 
 
 def pull(im, z, flow, s):

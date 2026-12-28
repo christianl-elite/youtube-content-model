@@ -68,6 +68,6 @@ if __name__ == "__main__":
     put(fx, boom(), P["18"][1], .7); put(fx, ring(990, 2.0), P["18"][1] + .45, .25)
     at = {"his": on("02a"), "bad": on("04a"), "dig": on("11a"), "alone": on("12b"), "silver": on("15"), "maybe": on("16a"), "last": on("18")}
     loud = np.sqrt(np.convolve(v ** 2, np.ones(4800) / 4800, "same")); duck = np.convolve(1 - .5 * np.clip(loud / .05, 0, 1), np.ones(4800) / 4800, "same")
-    mu = room(score(D, at), 2.4, .5)[:len(v)]; mu *= .17 / np.abs(mu).max() * duck; q = int(P["18"][1] * SR); mu[q:] *= np.exp(-t_(D + 1)[:len(mu) - q] / .25)
-    fx = room(fx, 1.8, .22) * (.55 + .45 * duck); x = np.tanh((room(v, .5, .05) * 2.1 + fx * .34 + mu) * 1.05); x[-int(.25 * SR):] *= np.linspace(1, 0, int(.25 * SR)); x *= .89 / np.abs(x).max()
-    sf.write(sys.argv[1], np.stack([x, x], 1), SR); r = lambda q: round(20 * math.log10(np.sqrt((q ** 2).mean()) + 1e-9), 1); print("seconds", round(D, 2), "dB voice", r(v * 2.1), "music", r(mu), "effects", r(fx * .34))
+    mu = room(score(D, at), 2.4, .5)[:len(v)]; mu *= .25 / np.abs(mu).max() * duck; q = int(P["18"][1] * SR); mu[q:] *= np.exp(-t_(D + 1)[:len(mu) - q] / .25)
+    fx = room(fx, 1.8, .22) * (.55 + .45 * duck); x = np.tanh((room(v, .5, .05) * 2.1 + fx * .46 + mu) * 1.05); x[-int(.25 * SR):] *= np.linspace(1, 0, int(.25 * SR)); x *= .74 / np.abs(x).max()
+    sf.write(sys.argv[1], np.stack([x, x], 1), SR); r = lambda q: round(20 * math.log10(np.sqrt((q ** 2).mean()) + 1e-9), 1); print("seconds", round(D, 2), "dB voice", r(v * 2.1), "music", r(mu), "effects", r(fx * .46))
