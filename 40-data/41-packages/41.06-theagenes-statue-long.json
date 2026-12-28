@@ -1,0 +1,309 @@
+{
+ "video": "The statue that was exiled",
+ "format": "long",
+ "script": "../44-scripts/44.05-theagenes-statue-long.txt",
+ "concept": {
+  "demand_gap": 3,
+  "sustainable": 4,
+  "hard_to_copy": 3,
+  "packaging_pull": 5
+ },
+ "packages": [
+  {
+   "id": "seabed",
+   "title": "Why a City Drowned Its Greatest Champion",
+   "thumbnail": {
+    "idea": "A bronze athlete stands on the sea floor",
+    "composition": "full figure underwater, light from above",
+    "text": "",
+    "image": "covers/wide-statue-seabed.jpg",
+    "subject_box": [
+     0.32,
+     0.12,
+     0.62,
+     1
+    ]
+   },
+   "promise": "We learn why a champion was put at the bottom of the sea.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "a city once threw its greatest champion into the sea"
+    },
+    {
+     "kind": "payoff",
+     "quote": "They took the statue of Theagenes out to sea, and dropped it in"
+    }
+   ],
+   "scores": {
+    "curiosity": 9,
+    "visual_clarity": 8,
+    "synergy": 8,
+    "emotion_stakes": 7,
+    "mobile_readability": 7,
+    "originality": 8,
+    "accuracy": 8
+   },
+   "strengths": [
+    "The title sounds like a killing and the picture changes what it means"
+   ],
+   "weaknesses": [
+    "Green on green, so he sinks into the water at phone size"
+   ]
+  },
+  {
+   "id": "toppling",
+   "title": "He Whipped a Statue Every Night. Then It Fell.",
+   "thumbnail": {
+    "idea": "A bronze athlete falls toward a man with a whip",
+    "composition": "two figures, diagonal fall, night",
+    "text": "",
+    "image": "covers/wide-statue-toppling.jpg",
+    "subject_box": [
+     0.25,
+     0.13,
+     0.8,
+     1
+    ]
+   },
+   "promise": "A man's hatred of a statue kills him.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "a city once threw its greatest champion into the sea"
+    },
+    {
+     "kind": "payoff",
+     "quote": "And then, one night, the statue fell on him"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 7,
+    "synergy": 6,
+    "emotion_stakes": 8,
+    "mobile_readability": 7,
+    "originality": 8,
+    "accuracy": 9
+   },
+   "strengths": [
+    "The second before it lands"
+   ],
+   "weaknesses": [
+    "The title tells you what the picture shows"
+   ]
+  },
+  {
+   "id": "defendant",
+   "title": "Why the Ancient Greeks Put Objects on Trial",
+   "thumbnail": {
+    "idea": "A roped bronze man stands before a jury",
+    "composition": "full figure on a plinth, courtroom light",
+    "text": "",
+    "image": "covers/wide-statue-defendant.jpg",
+    "subject_box": [
+     0.38,
+     0.15,
+     0.62,
+     1
+    ]
+   },
+   "promise": "We learn the reason behind a law that sounds absurd.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "a city once threw its greatest champion into the sea"
+    },
+    {
+     "kind": "payoff",
+     "quote": "It was because of what a killing did to a place"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 7,
+    "synergy": 8,
+    "emotion_stakes": 5,
+    "mobile_readability": 7,
+    "originality": 6,
+    "accuracy": 9
+   },
+   "strengths": [
+    "A question with a real answer"
+   ],
+   "weaknesses": [
+    "Small channels have used the trial as a title many times"
+   ]
+  },
+  {
+   "id": "net",
+   "title": "The Sea Gave Him Back and They Made Him a God",
+   "thumbnail": {
+    "idea": "A bronze hand rises from the sea through a net",
+    "composition": "giant hand, sunset, low angle",
+    "text": "",
+    "image": "covers/wide-statue-net.jpg",
+    "subject_box": [
+     0,
+     0.2,
+     1,
+     1
+    ]
+   },
+   "promise": "Something comes out of the sea and is worshipped.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "a city once threw its greatest champion into the sea"
+    },
+    {
+     "kind": "payoff",
+     "quote": "They sacrificed to him. Not as a man they remembered. As a god"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 8,
+    "synergy": 8,
+    "emotion_stakes": 6,
+    "mobile_readability": 8,
+    "originality": 8,
+    "accuracy": 9
+   },
+   "strengths": [
+    "Strange and simple at any size"
+   ],
+   "weaknesses": [
+    "It gives away the ending"
+   ]
+  },
+  {
+   "id": "empty-base",
+   "title": "They Punished Him. Then the Harvests Failed.",
+   "thumbnail": {
+    "idea": "An empty stone base in a cracked, dead field",
+    "composition": "missing subject, bright day",
+    "text": "",
+    "image": "covers/wide-statue-empty-base.jpg",
+    "subject_box": [
+     0.18,
+     0.26,
+     0.62,
+     1
+    ]
+   },
+   "promise": "A punishment is followed by a famine.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "a city once threw its greatest champion into the sea"
+    },
+    {
+     "kind": "payoff",
+     "quote": "And then the earth stopped giving them food"
+    }
+   ],
+   "scores": {
+    "curiosity": 7,
+    "visual_clarity": 6,
+    "synergy": 7,
+    "emotion_stakes": 6,
+    "mobile_readability": 7,
+    "originality": 7,
+    "accuracy": 8
+   },
+   "strengths": [
+    "You look for who is missing"
+   ],
+   "weaknesses": [
+    "It could be any block of stone"
+   ]
+  },
+  {
+   "id": "face-seabed",
+   "title": "Why a City Drowned Its Greatest Champion",
+   "thumbnail": {
+    "idea": "A bronze face with blank eyes looks up from the sea floor",
+    "composition": "face close-up underwater",
+    "text": "",
+    "image": "covers/wide-statue-face-seabed.jpg",
+    "subject_box": [
+     0.28,
+     0.2,
+     0.62,
+     1
+    ]
+   },
+   "promise": "We learn why a champion was put at the bottom of the sea.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "a city once threw its greatest champion into the sea"
+    },
+    {
+     "kind": "payoff",
+     "quote": "They took the statue of Theagenes out to sea, and dropped it in"
+    }
+   ],
+   "scores": {
+    "curiosity": 9,
+    "visual_clarity": 9,
+    "synergy": 9,
+    "emotion_stakes": 7,
+    "mobile_readability": 9,
+    "originality": 8,
+    "accuracy": 8
+   },
+   "strengths": [
+    "A face you can read at any size, and a title that makes it worse"
+   ],
+   "weaknesses": [
+    "Until the first line, \"champion\" could mean a living man"
+   ],
+   "improves": "seabed"
+  },
+  {
+   "id": "toppling-close",
+   "title": "He Whipped a Statue Every Night. Then It Fell.",
+   "thumbnail": {
+    "idea": "The statue fills the frame as the man throws up a hand",
+    "composition": "two figures, tight diagonal",
+    "text": "",
+    "image": "covers/wide-statue-toppling-close.jpg",
+    "subject_box": [
+     0.1,
+     0,
+     0.93,
+     1
+    ]
+   },
+   "promise": "A man's hatred of a statue kills him.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "a city once threw its greatest champion into the sea"
+    },
+    {
+     "kind": "payoff",
+     "quote": "And then, one night, the statue fell on him"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 8,
+    "synergy": 7,
+    "emotion_stakes": 8,
+    "mobile_readability": 8,
+    "originality": 8,
+    "accuracy": 9
+   },
+   "strengths": [
+    "Both figures and the whip are clear"
+   ],
+   "weaknesses": [
+    "Title and picture still tell the same half of the story"
+   ],
+   "improves": "toppling"
+  }
+ ]
+}

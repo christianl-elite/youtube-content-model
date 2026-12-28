@@ -1,0 +1,2297 @@
+{
+ "phrases": {
+  "weird ancient history": {
+   "recent": 35,
+   "median_views": 415783,
+   "share_under_1000": 0.14,
+   "verdict": "not crowded on this sample"
+  },
+  "ancient greece story": {
+   "recent": 30,
+   "median_views": 341666.5,
+   "share_under_1000": 0.0,
+   "verdict": "not crowded on this sample"
+  },
+  "ea nasir": {
+   "recent": 39,
+   "median_views": 793,
+   "share_under_1000": 0.51,
+   "verdict": "not crowded on this sample"
+  },
+  "ancient persia history": {
+   "recent": 41,
+   "median_views": 116795,
+   "share_under_1000": 0.05,
+   "verdict": "not crowded on this sample"
+  }
+ },
+ "scanned": "2026-12-24",
+ "format": "short",
+ "channels": 7,
+ "videos": [
+  {
+   "id": "QRA1-6imP3s",
+   "title": "How can you overcome writer’s block?",
+   "view_count": 45000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 0.38
+  },
+  {
+   "id": "ALWp-RMMP5k",
+   "title": "What inspired us to create Pandora’s Legacy? #shorts #puzzle #escaperoom #boardgames",
+   "view_count": 88000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 0.74
+  },
+  {
+   "id": "g-Ff2A4B358",
+   "title": "Behind-the-scenes look at illustrator Senne Trip creating the art of Pandora’s Legacy",
+   "view_count": 94000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 0.79
+  },
+  {
+   "id": "i13h9MO4Zuk",
+   "title": "It’s not your typical jigsaw puzzle — it’s your next great adventure",
+   "view_count": 68000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 0.57
+  },
+  {
+   "id": "5XrS3DHMFeY",
+   "title": "Happy Teacher Appreciation Week!",
+   "view_count": 100000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 0.84
+  },
+  {
+   "id": "17yqQJLQN_4",
+   "title": "Do you dare open Pandora’s box?",
+   "view_count": 105000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 0.9
+  },
+  {
+   "id": "RSbi3BC-N9k",
+   "title": "Changing the future, one student voice at a time #shorts",
+   "view_count": 180000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 1.51
+  },
+  {
+   "id": "MdM6osj5Jlg",
+   "title": "Do you ever feel isolated amongst your peers? #shorts",
+   "view_count": 285000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 2.39
+  },
+  {
+   "id": "Xn2H8oaeUgg",
+   "title": "Become a patron of TED-Ed! #shorts",
+   "view_count": 133000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 0.84
+  },
+  {
+   "id": "uDaFgNcTVSE",
+   "title": "3 ways to choose a sunscreen #shorts",
+   "view_count": 167000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 1.18
+  },
+  {
+   "id": "xDNzz8yAH7I",
+   "title": "3 things you may not know about the Declaration of Independence #shorts",
+   "view_count": 381000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 2.68
+  },
+  {
+   "id": "_XQTOuSw3d4",
+   "title": "What is Juneteenth, and why is it important? #shorts #juneteenth",
+   "view_count": 239000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 1.5
+  },
+  {
+   "id": "tJU3Q9nOPuc",
+   "title": "Do your students have big ideas? #shorts",
+   "view_count": 104000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 0.65
+  },
+  {
+   "id": "Pw40-IoL5kY",
+   "title": "Trust the process #shorts",
+   "view_count": 151000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 1.01
+  },
+  {
+   "id": "jC6574N5SAA",
+   "title": "Together, we can save the planet #shorts #earthday",
+   "view_count": 110000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 0.69
+  },
+  {
+   "id": "YYkuVWDeax4",
+   "title": "What’s your best guess? #shorts",
+   "view_count": 127000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 0.73
+  },
+  {
+   "id": "gD9TKqQrWkU",
+   "title": "Are we all just players in the game of life? #shorts",
+   "view_count": 196000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 1.41
+  },
+  {
+   "id": "u4rjoRR-8Ww",
+   "title": "What’s your best guess? #shorts",
+   "view_count": 104000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 0.75
+  },
+  {
+   "id": "KP-9g4Q8PRA",
+   "title": "Why isn't Hisako Koyama more famous? #shorts",
+   "view_count": 201000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 1.45
+  },
+  {
+   "id": "eKc1MtwNFlU",
+   "title": "What’s your best guess? #shorts",
+   "view_count": 107000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 0.7
+  },
+  {
+   "id": "KWbuAjx95-k",
+   "title": "Would you take the road less traveled? #shorts",
+   "view_count": 571000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 4.11
+  },
+  {
+   "id": "WqZxwyklmgI",
+   "title": "Sneak peek at the making of a TED-Ed animation #shorts",
+   "view_count": 153000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 1.1
+  },
+  {
+   "id": "0hxOTt6nHj0",
+   "title": "We’ve just launched *five* new channels! #shorts",
+   "view_count": 67000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 0.44
+  },
+  {
+   "id": "pHWHWHeLUKw",
+   "title": "TED-Ed's top 10 animations of 2022! #shorts",
+   "view_count": 236000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TED-Ed",
+   "subscribers": null,
+   "ratio": 1.7
+  },
+  {
+   "id": "JlSw9e1K_tw",
+   "title": "Is The Ark of the Covenant On Oak Island? | Ancient Aliens",
+   "view_count": 10000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.55
+  },
+  {
+   "id": "8k589tUe0Ss",
+   "title": "Simple Artifacts Reveal Big Secrets! | The Curse of Oak Island",
+   "view_count": 10000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.55
+  },
+  {
+   "id": "O8ig2sDNEz8",
+   "title": "The everlasting secrets of the Sphinx",
+   "view_count": 4600,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.59
+  },
+  {
+   "id": "rmMgIlXZS58",
+   "title": "A Rivalry That Destroyed History | The UnBelievable with Dan Aykroyd",
+   "view_count": 2500,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.32
+  },
+  {
+   "id": "52uT8c5O_O0",
+   "title": "Preserving Walrus Meat | Mountain Men: Wild North",
+   "view_count": 4500,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.57
+  },
+  {
+   "id": "XwiODe5pM6k",
+   "title": "Did The British Military Find Treasure? | The Curse of Oak Island",
+   "view_count": 9200,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.43
+  },
+  {
+   "id": "iJeU4__-LXY",
+   "title": "City of Constellations | Ancient Aliens",
+   "view_count": 4700,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.6
+  },
+  {
+   "id": "eOjvhy8Igq4",
+   "title": "The Legendary Holy Grail | History's Mystery Files",
+   "view_count": 5200,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.66
+  },
+  {
+   "id": "hGv96hcF7Js",
+   "title": "Man With Mysterious Power | The UnBelievable with Dan Aykroyd",
+   "view_count": 12000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.69
+  },
+  {
+   "id": "o0sJkXlExW0",
+   "title": "The Arctic's MOST DANGEROUS Predator | Mountain Men: Wild North",
+   "view_count": 8000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.95
+  },
+  {
+   "id": "qbSGP5VPiLg",
+   "title": "Boston Alien Abduction | Ancient Aliens",
+   "view_count": 7700,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.8
+  },
+  {
+   "id": "CT8fNLrjLJU",
+   "title": "Proof of a Treasure Chest? | The Curse of Oak Island",
+   "view_count": 28000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 3.57
+  },
+  {
+   "id": "t-BINE-GgQ0",
+   "title": "All 10 Missiles Went DARK! | History's Mystery Files",
+   "view_count": 10000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.27
+  },
+  {
+   "id": "9KAsWqBzhwg",
+   "title": "Motor Generates UNLIMITED POWER?! | The UnBelievable with Dan Aykroyd",
+   "view_count": 6500,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.65
+  },
+  {
+   "id": "snhLMWgHis0",
+   "title": "Dots Connect With New Discovery | The Curse of Oak Island",
+   "view_count": 56000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 6.22
+  },
+  {
+   "id": "hVy68xPCrb8",
+   "title": "UFO's In the Renaissance | Ancient Aliens",
+   "view_count": 10000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.8
+  },
+  {
+   "id": "MbLYm78b-PE",
+   "title": "Heart Attack Inducing-Weapon | History's Mystery Files",
+   "view_count": 6700,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.38
+  },
+  {
+   "id": "Ld8vrCHBgDY",
+   "title": "Gambling Cheat Code Discovered? | The UnBelievable with Dan Aykroyd",
+   "view_count": 5600,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.33
+  },
+  {
+   "id": "O03imaoSEQQ",
+   "title": "WAY Too Close To A Wildfire | Mountain Men: Wild North",
+   "view_count": 21000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.27
+  },
+  {
+   "id": "V4RkJl-TgQw",
+   "title": "Mysterious Well Uncovered in Lot 5 | The Curse of Oak Island",
+   "view_count": 36000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 2.18
+  },
+  {
+   "id": "52DFWNPrdnk",
+   "title": "Christopher Columbus' Alien Encounter | Ancient Aliens",
+   "view_count": 15000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.07
+  },
+  {
+   "id": "6jL9RdEOxcU",
+   "title": "Top Secret Cold War Rooms | History's Mystery Files",
+   "view_count": 20000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.25
+  },
+  {
+   "id": "wnl9ZugdEi0",
+   "title": "Pope On Trial | The UnBelievable with Dan Aykroyd",
+   "view_count": 19000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.19
+  },
+  {
+   "id": "KpRUhMXw6rA",
+   "title": "Urgent Midnight Sled Run | Mountain Men: Wild North",
+   "view_count": 18000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.12
+  },
+  {
+   "id": "jAN47zGuhNw",
+   "title": "Did ETs Cause the Bubonic Plague? | Ancient Aliens",
+   "view_count": 8700,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.5
+  },
+  {
+   "id": "bfYA-sp1CE4",
+   "title": "Is This A REAL Haunted House? | The UnBelievable",
+   "view_count": 5400,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.34
+  },
+  {
+   "id": "8zRfeAVfSXM",
+   "title": "The Declaration of Independence Found at a YARD SALE?!",
+   "view_count": 17000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.36
+  },
+  {
+   "id": "eDIFEB3HZAg",
+   "title": "Enemy Fighter Jets | Mission to Honor",
+   "view_count": 8200,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.66
+  },
+  {
+   "id": "NhHqhdJu1xg",
+   "title": "Was Noah's Ark Filled with Alien DNA? | Ancient Aliens",
+   "view_count": 13000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.39
+  },
+  {
+   "id": "gzAzrbe8C1k",
+   "title": "The ULTIMATE War Deception | The UnBelievable",
+   "view_count": 30000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 3.55
+  },
+  {
+   "id": "gcjxYcxy7vo",
+   "title": "Can This GIANT Freezer Cross A River? | Mountain Men: Wild North",
+   "view_count": 10000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.99
+  },
+  {
+   "id": "Dg7Y1rfLHww",
+   "title": "Was This The First Atomic Bomb? | Ancient Aliens",
+   "view_count": 12000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.09
+  },
+  {
+   "id": "YQ1sgP6FQOU",
+   "title": "The Dolls No One Should Play With | Haunted History",
+   "view_count": 4600,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.42
+  },
+  {
+   "id": "VWYDk544zng",
+   "title": "Huge Pumpkin Collection for Sale! | American Pickers",
+   "view_count": 6900,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.63
+  },
+  {
+   "id": "R6iV2ir0CYM",
+   "title": "Can Randy Prevent A Wildfire? | Mountain Men: Wild North",
+   "view_count": 8200,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.78
+  },
+  {
+   "id": "mSUiQ1XjyX0",
+   "title": "Why Are 50,000 Meteorites Embedded in Antarctic Ice? | The UnXplained",
+   "view_count": 24000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 3.0
+  },
+  {
+   "id": "YqFweJC0Xrs",
+   "title": "Why Would Aliens Come to Earth? | Ancient Aliens",
+   "view_count": 12000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.57
+  },
+  {
+   "id": "R06erX3ruRs",
+   "title": "Bloody Mary: Who Is the Woman in the Mirror?",
+   "view_count": 7800,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.99
+  },
+  {
+   "id": "JgKLgIJkDpw",
+   "title": "Dolphins Save Human From Certain Death! | The UnBelievable",
+   "view_count": 7500,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.78
+  },
+  {
+   "id": "Y3fOHVdr8S8",
+   "title": "Can the Pickers rescue this Ford? | American Pickers",
+   "view_count": 11000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.38
+  },
+  {
+   "id": "o0Ce41S0Yv0",
+   "title": "Alicia's INCREDIBLE Return to Bear Hunting | Mountain Men: Wild North",
+   "view_count": 7300,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.74
+  },
+  {
+   "id": "-CmoSMnBQ4c",
+   "title": "Sacred Temple Holds Buddha's Tooth | The UnXplained",
+   "view_count": 6200,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.63
+  },
+  {
+   "id": "q4DauOpmrbQ",
+   "title": "Are Aliens Watching Us? | Ancient Aliens",
+   "view_count": 32000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 4.18
+  },
+  {
+   "id": "AkbHGH0Xmzw",
+   "title": "Anne Boleyn & The Tower of London | Haunted History",
+   "view_count": 27000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 3.53
+  },
+  {
+   "id": "sNIAGUX3KvQ",
+   "title": "The Car Polo Phenomenon | The UnBelievable",
+   "view_count": 5700,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.69
+  },
+  {
+   "id": "ppFNt1R1cZk",
+   "title": "Is This Wagon ORIGINAL?! | American Pickers",
+   "view_count": 8800,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.15
+  },
+  {
+   "id": "BXrgzNV4Sjs",
+   "title": "Sled Dogs Abandon Handler | Mountain Men: Wild North",
+   "view_count": 11000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 1.44
+  },
+  {
+   "id": "POXi3CAg0JU",
+   "title": "CURSED Diamond Wreaks Havoc | The UnXplained",
+   "view_count": 7100,
+   "timestamp": null,
+   "duration": null,
+   "channel": "HISTORY",
+   "subscribers": null,
+   "ratio": 0.86
+  },
+  {
+   "id": "j274cW8eUpk",
+   "title": "What Happened To Anonymous?",
+   "view_count": 49000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.59
+  },
+  {
+   "id": "_5r57APxk2Q",
+   "title": "Daniel Radcliffe's Favorite Harry Potter Movie",
+   "view_count": 353000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 5.74
+  },
+  {
+   "id": "rbKy8bPJkPY",
+   "title": "Math To Impress Your Crush",
+   "view_count": 50000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.6
+  },
+  {
+   "id": "l4pXXhvUpEo",
+   "title": "Cher is Amanda Seyfried's Grandma, Didn't You Know?",
+   "view_count": 27000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.32
+  },
+  {
+   "id": "bUxzHxiAvdI",
+   "title": "Why Can't You Divide by Zero?",
+   "view_count": 5800000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 94.31
+  },
+  {
+   "id": "jOmkPGdO2iY",
+   "title": "Zero Survival Instincts, Just Vibes 🐼",
+   "view_count": 94000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 1.53
+  },
+  {
+   "id": "n5p7Q0TyoG4",
+   "title": "Solving For 𝒙... Hoping The Answer Is U",
+   "view_count": 352000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 5.72
+  },
+  {
+   "id": "MyjsdK2kvD0",
+   "title": "Toilet Paper Math",
+   "view_count": 831000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 17.31
+  },
+  {
+   "id": "CVCFjwL28Co",
+   "title": "How Alan Ritchson Fought a 7'2 400lbs Guy",
+   "view_count": 45000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.76
+  },
+  {
+   "id": "PU_n0CR3-es",
+   "title": "Sperm Whales & Blowholes",
+   "view_count": 15000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.25
+  },
+  {
+   "id": "O66CZCdPrC0",
+   "title": "Never Tip The Waiter After Your Food...",
+   "view_count": 73000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 1.6
+  },
+  {
+   "id": "IYNwMQRyUyY",
+   "title": "Where Is Andy Burnham's Accent From?",
+   "view_count": 20000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.44
+  },
+  {
+   "id": "T_Avoj6c_EU",
+   "title": "Don't Make Pour Decisions This Christmas",
+   "view_count": 46000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 1.02
+  },
+  {
+   "id": "1DIPPbPEBk8",
+   "title": "Why Ben Stiller Chose To Be Really, Really, Ridiculously Good Looking",
+   "view_count": 21000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.46
+  },
+  {
+   "id": "_nAEKHP5do8",
+   "title": "The Marco Polo Pasta Myth",
+   "view_count": 45000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.97
+  },
+  {
+   "id": "R8YzAllKloc",
+   "title": "Gordon Ramsay's S-tier Cooking Advice",
+   "view_count": 49000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 1.05
+  },
+  {
+   "id": "QnuDn1-ff2k",
+   "title": "Gordon Ramsay Saves Your Cooking",
+   "view_count": 11000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.24
+  },
+  {
+   "id": "fBtxQYXVLB4",
+   "title": "Why Do We Eat Turkey on Thanksgiving?",
+   "view_count": 62000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 1.33
+  },
+  {
+   "id": "UuUmd_npdrQ",
+   "title": "DnD: Best Tips For a First-time Dungeon Master",
+   "view_count": 47000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 1.0
+  },
+  {
+   "id": "B9Nz4Xd4sh8",
+   "title": "This is When Most Airplane Accidents Happen",
+   "view_count": 65000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 1.41
+  },
+  {
+   "id": "rK73BdK07YA",
+   "title": "\"Malaysia Airlines Flight 370 Was an Intentional Act\"",
+   "view_count": 123000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 2.7
+  },
+  {
+   "id": "moAMzzd5JcU",
+   "title": "The Safest Seat on an Airplane",
+   "view_count": 44000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.81
+  },
+  {
+   "id": "ySXW31aAr08",
+   "title": "Is It Possible For Iron Man's Arc Reactor To Exist?",
+   "view_count": 94000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 1.72
+  },
+  {
+   "id": "-5Dp2zyYCw8",
+   "title": "Astronomer Answers: What's The Most Extreme Exoplanet?",
+   "view_count": 27000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.47
+  },
+  {
+   "id": "f00ylpETI_E",
+   "title": "Zoomers, It's True: You Have It Worse Than Boomers",
+   "view_count": 27000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.47
+  },
+  {
+   "id": "9bSnd4dMCNg",
+   "title": "Dwayne Wade: Underrated?",
+   "view_count": 30000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.62
+  },
+  {
+   "id": "FakfOBMQxlQ",
+   "title": "Udonis' Ball Knowledge Is Unmatched",
+   "view_count": 62000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 1.65
+  },
+  {
+   "id": "XoZtYI_8Mhc",
+   "title": "Why Was Ethan Hawke at Taylor Swift's Wedding?",
+   "view_count": 76000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 2.03
+  },
+  {
+   "id": "TQy7UBIQ8JY",
+   "title": "Ex-FBI Agent Dispels Common Body Language Myths",
+   "view_count": 52000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 1.39
+  },
+  {
+   "id": "o5-cHsfdHQ0",
+   "title": "The Legend of Herobrine",
+   "view_count": 18000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.46
+  },
+  {
+   "id": "Xq0GW-6alho",
+   "title": "The Truth Behind The Witches Hat",
+   "view_count": 39000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.85
+  },
+  {
+   "id": "_u07GhQgNvk",
+   "title": "Skipping The Gym To Exercise My Rights 💅",
+   "view_count": 36000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.78
+  },
+  {
+   "id": "l0ZhENzV_14",
+   "title": "Mr. Johnson: Abbott Elementary's Many-Faced God",
+   "view_count": 39000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.9
+  },
+  {
+   "id": "84lXf5WMVJo",
+   "title": "The Real Reason Bollywood Movies Have Songs",
+   "view_count": 40000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 1.03
+  },
+  {
+   "id": "1bnQLdU-9Jc",
+   "title": "Pumped Diesel In Your Car Instead of Gas? Watch This",
+   "view_count": 644000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 16.51
+  },
+  {
+   "id": "EE3UFgisH00",
+   "title": "America Used To Be Great at Taxing The Rich...",
+   "view_count": 768000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 19.69
+  },
+  {
+   "id": "d7r1EjcGW0Q",
+   "title": "Biomedical Scientist Schools AI On Probiotics",
+   "view_count": 39000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.99
+  },
+  {
+   "id": "8meBOVJM6xU",
+   "title": "Biomedical Scientist Debunks 5 Cancer-Causing Myths",
+   "view_count": 47000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 1.19
+  },
+  {
+   "id": "lSdhJqBKJ1c",
+   "title": "Who Wins? Kai Cenat vs. iShowSpeed",
+   "view_count": 19000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.36
+  },
+  {
+   "id": "EAK4Y_wPSlY",
+   "title": "Will Kai Cenat Be In GTA 6?",
+   "view_count": 21000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.35
+  },
+  {
+   "id": "wD0ls4xORxY",
+   "title": "The Origin of Reckless Ben",
+   "view_count": 26000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.44
+  },
+  {
+   "id": "ggCR7sHtHxU",
+   "title": "Rhett & Link not Link & Rhett",
+   "view_count": 70000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 1.32
+  },
+  {
+   "id": "f4_GfqvKG1I",
+   "title": "We could be heroes?",
+   "view_count": 115000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 1.93
+  },
+  {
+   "id": "vUzWMaQVNSQ",
+   "title": "Is AFC Richmond a Real Football Club?",
+   "view_count": 60000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.93
+  },
+  {
+   "id": "-2J9A3gSl8E",
+   "title": "Sturdy Parenting Not Gentle Parenting",
+   "view_count": 59000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 0.91
+  },
+  {
+   "id": "vsi8DMuAqq4",
+   "title": "Ms. Rachel's Emotional Best Moment",
+   "view_count": 121000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 2.03
+  },
+  {
+   "id": "s8yKzkWDv60",
+   "title": "We Asked Green Day If They Support AI...",
+   "view_count": 252000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 4.24
+  },
+  {
+   "id": "TrO0elgCNB4",
+   "title": "Does Green Day Do Weddings?",
+   "view_count": 701000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "WIRED",
+   "subscribers": null,
+   "ratio": 11.78
+  },
+  {
+   "id": "xR3mZypHyR0",
+   "title": "thomas the crank engine",
+   "view_count": 23000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.73
+  },
+  {
+   "id": "CtmAkOmR5SI",
+   "title": "⭐ / R",
+   "view_count": 26000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.83
+  },
+  {
+   "id": "dpbmVv2m1sM",
+   "title": "the soup chefs yearn for iron fish",
+   "view_count": 27000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.86
+  },
+  {
+   "id": "d5JSo_PJKUM",
+   "title": "mountain beats witch",
+   "view_count": 26000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.83
+  },
+  {
+   "id": "x38mUSnHuPU",
+   "title": "mug-mogging indigo",
+   "view_count": 27000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.86
+  },
+  {
+   "id": "1EOzX1KqzNc",
+   "title": "if you don't have Ivy League, store-bought is fine",
+   "view_count": 31000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.05
+  },
+  {
+   "id": "WjEv9X_9vYk",
+   "title": "\"Bring the flavor to the fish\" –Young Cardamon",
+   "view_count": 32000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.88
+  },
+  {
+   "id": "psIf-IGfdcE",
+   "title": "Now THIS is meme-referencing!",
+   "view_count": 48000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.3
+  },
+  {
+   "id": "_8whoJjkA_c",
+   "title": "Sun Tzu's The Art of Chore",
+   "view_count": 46000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.07
+  },
+  {
+   "id": "WmCChiPnCmU",
+   "title": "Biddy Blas for Galactic Chancellor",
+   "view_count": 54000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.2
+  },
+  {
+   "id": "uJ4Q_dnQo60",
+   "title": "let slip the dogs of war",
+   "view_count": 42000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.88
+  },
+  {
+   "id": "pBYOU-egUa0",
+   "title": "Baby? baby  –  Book? also baby",
+   "view_count": 74000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.56
+  },
+  {
+   "id": "3q0YjkXlGi0",
+   "title": "in case of emergency: yap",
+   "view_count": 44000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.86
+  },
+  {
+   "id": "habaU4MDLW0",
+   "title": "All I Got Are These Worthless Platinum Rocks",
+   "view_count": 235000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 4.95
+  },
+  {
+   "id": "wHpA5JQTTeo",
+   "title": "his weapon of choice is \"hallway\"",
+   "view_count": 48000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.95
+  },
+  {
+   "id": "zItcow0mVYo",
+   "title": "On A Dark Desert Highway",
+   "view_count": 422000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 9.27
+  },
+  {
+   "id": "XMgfUuaD65w",
+   "title": "I'm you but I post the clips",
+   "view_count": 47000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.91
+  },
+  {
+   "id": "zqBQOVpEt54",
+   "title": "dino-soaring above gender essentialism",
+   "view_count": 55000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.21
+  },
+  {
+   "id": "3huw7PuT9zU",
+   "title": "This title is false",
+   "view_count": 42000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.87
+  },
+  {
+   "id": "eecJkp8cLnU",
+   "title": "Red and Blue do DashCon Two",
+   "view_count": 36000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.76
+  },
+  {
+   "id": "RJllhDnct1w",
+   "title": "J'accuse, rouge!",
+   "view_count": 44000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.99
+  },
+  {
+   "id": "9w319GG9vcQ",
+   "title": "I Shall Not Look Upon His Like Again",
+   "view_count": 222000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 5.22
+  },
+  {
+   "id": "j_rzw4D9bqI",
+   "title": "37 going on 1930s",
+   "view_count": 21000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.49
+  },
+  {
+   "id": "_QCD85tbDyg",
+   "title": "In Space, no one can hear you With Markiplier",
+   "view_count": 49000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.17
+  },
+  {
+   "id": "1J2wrkv6ZYw",
+   "title": "No Legs To Stand On",
+   "view_count": 42000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.0
+  },
+  {
+   "id": "Ro_zdUX29IA",
+   "title": "welcome back to our Gwent's-play",
+   "view_count": 38000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.87
+  },
+  {
+   "id": "CvivqvBW3-Q",
+   "title": "Overly Suspicious Popcorn",
+   "view_count": 43000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.04
+  },
+  {
+   "id": "sGXO2oJmeic",
+   "title": "THE GOLDEN SHORES OF KANKAKEE",
+   "view_count": 41000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.96
+  },
+  {
+   "id": "E1V_KJvIsMI",
+   "title": "Blue's daughter: Certified MenaceTM",
+   "view_count": 56000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.32
+  },
+  {
+   "id": "a4HsKuHvzok",
+   "title": "The path is straight, I know it well",
+   "view_count": 38000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.88
+  },
+  {
+   "id": "slLzP5fZs-M",
+   "title": "Pretty Cure Privilege",
+   "view_count": 44000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.02
+  },
+  {
+   "id": "XOohg3-G-Qg",
+   "title": "Nobody cooks a better pasta",
+   "view_count": 39000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.9
+  },
+  {
+   "id": "BQMuDoQvtR8",
+   "title": "One coffee please, hold the coffee",
+   "view_count": 51000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.17
+  },
+  {
+   "id": "wQKW8aQ6fkA",
+   "title": "Welcome to the jungle, we have Board and Games",
+   "view_count": 43000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.96
+  },
+  {
+   "id": "2IkKOi_U_C8",
+   "title": "The Modern Prometheus Better Be Tall",
+   "view_count": 52000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.24
+  },
+  {
+   "id": "d4N4Gpu0Xlk",
+   "title": "A midnight snack, precious",
+   "view_count": 51000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.17
+  },
+  {
+   "id": "hvYoyoz5e3M",
+   "title": "would that be messed up or what anyway you're being assimilated",
+   "view_count": 41000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.92
+  },
+  {
+   "id": "8RwsbaDEOhc",
+   "title": "Aquamarine's first worst case scenario",
+   "view_count": 46000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.08
+  },
+  {
+   "id": "S34Mfl9_P2g",
+   "title": "The riveting emotional stakes of... Pokémon????",
+   "view_count": 36000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.82
+  },
+  {
+   "id": "kZFGXrx8k_c",
+   "title": "It's A Dog Eat Dog Underworld",
+   "view_count": 40000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.92
+  },
+  {
+   "id": "T_ejg5ARuJc",
+   "title": "Nosferatu Is Over Party",
+   "view_count": 51000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.24
+  },
+  {
+   "id": "3MhuK1JNsFc",
+   "title": "To Seek Out Dope Life And Sweet Civilizations",
+   "view_count": 34000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.82
+  },
+  {
+   "id": "GY0U2v73Me8",
+   "title": "nothing new under the lazarus pit",
+   "view_count": 42000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.98
+  },
+  {
+   "id": "Zvko6fyyW3w",
+   "title": "choleric temperament: the game",
+   "view_count": 45000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.08
+  },
+  {
+   "id": "DjTkrIHQALg",
+   "title": "over the fish and up the stairs, to dim sum we go",
+   "view_count": 39000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.9
+  },
+  {
+   "id": "50SqNn5-IR0",
+   "title": "gold medal murder roomba",
+   "view_count": 41000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 0.94
+  },
+  {
+   "id": "6a4aTvu4VHc",
+   "title": "The light is always greener on the other side of the water",
+   "view_count": 48000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 1.16
+  },
+  {
+   "id": "U3d8flzq3FM",
+   "title": "I [am totally a] Spy",
+   "view_count": 92000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Overly Sarcastic Productions",
+   "subscribers": null,
+   "ratio": 2.22
+  },
+  {
+   "id": "NhM-Y89s8yo",
+   "title": "We thought we knew how galaxies formed—until the James Webb Space Telescope revealed we were wrong.",
+   "view_count": 18000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.2
+  },
+  {
+   "id": "sxicv91axjg",
+   "title": "Paid content for @VisitQatar",
+   "view_count": 11000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.73
+  },
+  {
+   "id": "5sI0GF9YvW4",
+   "title": "Scientists Found Fish Getting High At The Bottom of Antarctica. Ocean Unknown Ep 2 out now!",
+   "view_count": 35000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 2.33
+  },
+  {
+   "id": "yONdBw2PLZo",
+   "title": "Paid content for @VisitAbuDhabiChannel",
+   "view_count": 15000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.0
+  },
+  {
+   "id": "n5Or9daICgw",
+   "title": "Who can own objects in space? The Artemis Accords are humanity's attempt to answer that question.",
+   "view_count": 21000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.4
+  },
+  {
+   "id": "P6E3s-Z-KEk",
+   "title": "Paid content for @gileadsciences",
+   "view_count": 9100,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.61
+  },
+  {
+   "id": "xFETyvDL5fs",
+   "title": "The health lessons that could help Thor in #AvengersDoomsday",
+   "view_count": 34000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 2.27
+  },
+  {
+   "id": "lOcj1mhssIw",
+   "title": "Presented by the Rolex and National Geographic Perpetual Planet Ocean Expeditions.",
+   "view_count": 15000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.0
+  },
+  {
+   "id": "VeW_DZp4PwE",
+   "title": "Ocean Unknown Official Trailer | Episode 1 out now!",
+   "view_count": 15000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.0
+  },
+  {
+   "id": "aYQxrYz9gW4",
+   "title": "Paid content for @VisitQatar",
+   "view_count": 11000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.71
+  },
+  {
+   "id": "P53tmRBBlY0",
+   "title": "THE BLUE ZONES EVOLUTION | Official Trailer | National Geographic",
+   "view_count": 14000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.9
+  },
+  {
+   "id": "v7IEhc_Lyq0",
+   "title": "These Are 4 MUST Try Foods In London 🍴",
+   "view_count": 17000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.1
+  },
+  {
+   "id": "4GnYwlwRfCU",
+   "title": "Paid content for @VisitAbuDhabiChannel",
+   "view_count": 15000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.94
+  },
+  {
+   "id": "4yj6kN0HZ_g",
+   "title": "When it comes to understanding the effects of space, twins can make the perfect test subjects.",
+   "view_count": 27000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.69
+  },
+  {
+   "id": "Fz6OgjFYqww",
+   "title": "Local knowledge is crucial for scientific research. #ExpeditionSavingOurSeas #PerpetualPlanet",
+   "view_count": 16000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.84
+  },
+  {
+   "id": "xriDMr2NIxE",
+   "title": "Experience 30 seconds of life in the Atlantic's mangroves #ExpeditionSavingOurSeas #PerpetualPlanet",
+   "view_count": 22000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.19
+  },
+  {
+   "id": "quC-zZrQ7xg",
+   "title": "Step into the Southern Ocean's underwater world #ExpeditionSavingOurSeas #PerpetualPlanet",
+   "view_count": 26000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.41
+  },
+  {
+   "id": "i4VKv6MGmko",
+   "title": "Don't even get Neil deGrasse Tyson started on supermoons 🫢",
+   "view_count": 16000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.76
+  },
+  {
+   "id": "9tHpEnemUEM",
+   "title": "Turns out, magic runs in the family—even in the wild! ✨🐾",
+   "view_count": 21000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.02
+  },
+  {
+   "id": "lbsoa334OLA",
+   "title": "Discover Santander's wide sandy beaches #BestOfTheWorld",
+   "view_count": 21000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.14
+  },
+  {
+   "id": "sUHgNdTGK4k",
+   "title": "Reasons to be hopeful for our oceans' future #ExpeditionSavingOurSeas #PerpetualPlanet",
+   "view_count": 20000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.05
+  },
+  {
+   "id": "QCbflwXb4ZY",
+   "title": "Tanya Badillo's beautiful tribute to the person who inspired her the most. #NatGeo9",
+   "view_count": 11000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.54
+  },
+  {
+   "id": "mNMWttSyY00",
+   "title": "You can't breathe on Mars without oxygen, but a strong breeze won't blow you over.",
+   "view_count": 25000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.52
+  },
+  {
+   "id": "lK6NKt9KUpU",
+   "title": "Visit Madison, Wisconsin #BestOfTheWorld",
+   "view_count": 17000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.83
+  },
+  {
+   "id": "-aJV7i8wZvQ",
+   "title": "Santander, Spain is calling #BestOfTheWorld",
+   "view_count": 14000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.68
+  },
+  {
+   "id": "qpLBihkHh2Q",
+   "title": "Paid content for @VisitAbuDhabiChannel",
+   "view_count": 13000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.68
+  },
+  {
+   "id": "dMTRx9yuJLs",
+   "title": "Dinosaurs roamed the Earth until 65 million years ago, so what took them out?",
+   "view_count": 21000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.35
+  },
+  {
+   "id": "BRakWKAV_bc",
+   "title": "Where would Tanya Badillo spend her perfect 6pm? #NatGeo9",
+   "view_count": 12000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.62
+  },
+  {
+   "id": "sSqg_VgKZZo",
+   "title": "Meet the giants of the Pacific #ExpeditionSavingOurSeas #PerpetualPlanet",
+   "view_count": 25000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.47
+  },
+  {
+   "id": "1KSRtRTtdfc",
+   "title": "The Voyager spacecrafts are the farthest objects humans have sent anywhere, but what do they carry?",
+   "view_count": 21000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.2
+  },
+  {
+   "id": "2Qg4LtMF1I0",
+   "title": "Who can explore the deep sea? #PerpetualPlanet #ExpeditionSavingOurSeas",
+   "view_count": 18000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.88
+  },
+  {
+   "id": "-8BNUahUXXI",
+   "title": "Maya Higa isn't just caring for the world around her—she's making it better #NatGeo9",
+   "view_count": 12000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.57
+  },
+  {
+   "id": "LFAnO5OW1ds",
+   "title": "A little slice of paradise 🌿",
+   "view_count": 35000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.71
+  },
+  {
+   "id": "Zj5vPvWZZao",
+   "title": "Does anybody else wish they were heading to Australia with Maya Higa? 🙋 #NatGeo9",
+   "view_count": 17000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.76
+  },
+  {
+   "id": "lSVGbs_Kd7k",
+   "title": "Take to the mountain trails in Kuélap, Peru #BestOfTheWorld",
+   "view_count": 30000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.4
+  },
+  {
+   "id": "HCpct3QkQMs",
+   "title": "Climbing Everest takes incredible determination. Capturing it on film adds a whole new challenge.",
+   "view_count": 20000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.89
+  },
+  {
+   "id": "UP604I-FA2c",
+   "title": "Paid content for @VisitAbuDhabiChannel",
+   "view_count": 23000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.0
+  },
+  {
+   "id": "HlBppczVCFc",
+   "title": "Easygoing lakeside adventures in Madison, Wisconsin #BestOfTheWorld",
+   "view_count": 22000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.85
+  },
+  {
+   "id": "wXLv8UL0mpA",
+   "title": "Discover one of the world's tallest waterfalls in Northern Peru #BestOfTheWorld",
+   "view_count": 36000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.6
+  },
+  {
+   "id": "83nq_Zo3jz0",
+   "title": "Reconnect with nature in Grenada #BestOfTheWorld",
+   "view_count": 46000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.96
+  },
+  {
+   "id": "PQPKERxmYzs",
+   "title": "Still looking for a Halloween costume? Try dressing up as the most terrifying thing in the universe.",
+   "view_count": 21000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.81
+  },
+  {
+   "id": "unv0pPzZA0M",
+   "title": "Spice things up in Grenada #BestOfTheWorld2027",
+   "view_count": 24000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.81
+  },
+  {
+   "id": "XY48dq8MO98",
+   "title": "Follow in Charles Darwin's footsteps in Cape Froward, Chile. #BestOfTheWorld2027",
+   "view_count": 28000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.02
+  },
+  {
+   "id": "iuUsXpwSArs",
+   "title": "Discover the best of Puerto Rico in 30 seconds #BestOfTheWorld",
+   "view_count": 17000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.58
+  },
+  {
+   "id": "5L3R1K8aJgk",
+   "title": "Teaching a young pangolin how to feed itself #Rolex #PerpetualPlanet #AfricaEarthsWildHome",
+   "view_count": 66000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 2.54
+  },
+  {
+   "id": "hfzSVUaufjA",
+   "title": "Presented by @ROLEX. National Geographic photographer Marcus Westberg filmed a pangolin feeding.",
+   "view_count": 258000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 9.92
+  },
+  {
+   "id": "gnJiW5m0gd0",
+   "title": "Why haven't we found any evidence of alien civilizations? The answer could be simple.",
+   "view_count": 31000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 1.19
+  },
+  {
+   "id": "QdUGDEkRMME",
+   "title": "There are more than 6,000 exoplanets",
+   "view_count": 19000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "National Geographic",
+   "subscribers": null,
+   "ratio": 0.64
+  },
+  {
+   "id": "7DYfdbB5mXI",
+   "title": "JoJo Posing at Steel Ball Run Locations IRL",
+   "view_count": 68000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TREY the Explainer",
+   "subscribers": null,
+   "ratio": null
+  },
+  {
+   "id": "gE0r5MGlChs",
+   "title": "Is this red barn real? 👁️ #eyecheckup #eyeexam #eyetest",
+   "view_count": 56000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TREY the Explainer",
+   "subscribers": null,
+   "ratio": null
+  },
+  {
+   "id": "8dT6Yd6FTwg",
+   "title": "I wanted an excuse to show off my historical cosplays 🏺 #cosplay #historicalreenactment #history",
+   "view_count": 150000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TREY the Explainer",
+   "subscribers": null,
+   "ratio": null
+  },
+  {
+   "id": "krhivasr1A8",
+   "title": "Only 1st Century AD kids will understand 😔",
+   "view_count": 167000,
+   "timestamp": null,
+   "duration": null,
+   "channel": "TREY the Explainer",
+   "subscribers": null,
+   "ratio": null
+  },
+  {
+   "id": "EQL1Ub9Xo3M",
+   "title": "Bedtime Story App for Insomniacs and History Lovers | #Yoretales #BedtimeStory #shorts",
+   "view_count": 322,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Bedtime & Historian ",
+   "subscribers": null,
+   "ratio": null
+  },
+  {
+   "id": "ukSPoQ1L8I4",
+   "title": "Yoretales is now on the App Store #historyforsleep #Yoretales #SleepStories #History #shorts",
+   "view_count": 1300,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Bedtime & Historian ",
+   "subscribers": null,
+   "ratio": null
+  },
+  {
+   "id": "ClTAsNgAPjA",
+   "title": "Yoretales is now available for pre order on App Store #Yoretales #SleepStories #History #sleepapp",
+   "view_count": 553,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Bedtime & Historian ",
+   "subscribers": null,
+   "ratio": null
+  },
+  {
+   "id": "mGle5gIGmG4",
+   "title": "We built an app for history lovers who can't sleep",
+   "view_count": 667,
+   "timestamp": null,
+   "duration": null,
+   "channel": "Bedtime & Historian ",
+   "subscribers": null,
+   "ratio": null
+  }
+ ],
+ "pairs": [
+  {
+   "breakout": {
+    "id": "q4DauOpmrbQ",
+    "title": "Are Aliens Watching Us? | Ancient Aliens",
+    "view_count": 32000,
+    "timestamp": null,
+    "duration": null,
+    "channel": "HISTORY",
+    "subscribers": null,
+    "ratio": 4.18
+   },
+   "underperformer": {
+    "id": "iJeU4__-LXY",
+    "title": "City of Constellations | Ancient Aliens",
+    "view_count": 4700,
+    "timestamp": null,
+    "duration": null,
+    "channel": "HISTORY",
+    "subscribers": null,
+    "ratio": 0.6
+   }
+  }
+ ]
+}

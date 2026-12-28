@@ -1,0 +1,309 @@
+{
+ "video": "Ea-nasir, the case reopened",
+ "format": "long",
+ "script": "../44-scripts/44.04-ea-nasir-long.txt",
+ "concept": {
+  "demand_gap": 4,
+  "sustainable": 4,
+  "hard_to_copy": 3,
+  "packaging_pull": 4
+ },
+ "packages": [
+  {
+   "id": "monolith",
+   "title": "History's Worst Merchant May Have Been Innocent",
+   "thumbnail": {
+    "idea": "A small man stands before a clay letter the size of a building",
+    "composition": "giant object against a tiny person, from behind",
+    "text": "",
+    "image": "covers/wide-copper-monolith.jpg",
+    "subject_box": [
+     0.15,
+     0,
+     0.7,
+     1
+    ]
+   },
+   "promise": "The most famous bad merchant gets a fair hearing.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "hardly anyone repeats"
+    },
+    {
+     "kind": "payoff",
+     "quote": "But it does not show a fraud"
+    }
+   ],
+   "scores": {
+    "curiosity": 9,
+    "visual_clarity": 7,
+    "synergy": 8,
+    "emotion_stakes": 6,
+    "mobile_readability": 7,
+    "originality": 8,
+    "accuracy": 8
+   },
+   "strengths": [
+    "Argues against what most people already believe"
+   ],
+   "weaknesses": [
+    "The man is small and we cannot see who he is"
+   ]
+  },
+  {
+   "id": "doorway",
+   "title": "The Complaints Were Still in His House",
+   "thumbnail": {
+    "idea": "A merchant holds out a copper ingot in his doorway",
+    "composition": "single figure front on, framed by a door",
+    "text": "",
+    "image": "covers/wide-copper-doorway.jpg",
+    "subject_box": [
+     0.24,
+     0.2,
+     0.55,
+     1
+    ]
+   },
+   "promise": "We read the letters found in the accused man's home.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "hardly anyone repeats"
+    },
+    {
+     "kind": "payoff",
+     "quote": "Because Nanni was not the only one"
+    }
+   ],
+   "scores": {
+    "curiosity": 7,
+    "visual_clarity": 8,
+    "synergy": 6,
+    "emotion_stakes": 5,
+    "mobile_readability": 8,
+    "originality": 6,
+    "accuracy": 9
+   },
+   "strengths": [
+    "A face, a doorway and the goods"
+   ],
+   "weaknesses": [
+    "He looks helpful, so the title has to carry the tension"
+   ]
+  },
+  {
+   "id": "stylus",
+   "title": "The Line Everyone Skips in the Oldest Complaint",
+   "thumbnail": {
+    "idea": "A hand presses a reed into a cracked clay letter",
+    "composition": "diagonal close-up of a hand",
+    "text": "",
+    "image": "covers/wide-copper-stylus.jpg",
+    "subject_box": [
+     0.48,
+     0.05,
+     1,
+     0.82
+    ]
+   },
+   "promise": "One overlooked line changes how the letter reads.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "hardly anyone repeats"
+    },
+    {
+     "kind": "payoff",
+     "quote": "on account of one trifling mina of silver"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 7,
+    "synergy": 8,
+    "emotion_stakes": 4,
+    "mobile_readability": 7,
+    "originality": 8,
+    "accuracy": 8
+   },
+   "strengths": [
+    "You start looking for the line in the picture"
+   ],
+   "weaknesses": [
+    "A long title, and no face"
+   ]
+  },
+  {
+   "id": "messenger",
+   "title": "600 Miles by Sea for Copper Nobody Wanted",
+   "thumbnail": {
+    "idea": "A lone man walks into the desert with an empty sack",
+    "composition": "single figure from behind, wide desert",
+    "text": "",
+    "image": "covers/wide-copper-messenger.jpg",
+    "subject_box": [
+     0.53,
+     0.13,
+     0.83,
+     1
+    ]
+   },
+   "promise": "A trade built on trust goes wrong a long way from home.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "hardly anyone repeats"
+    },
+    {
+     "kind": "payoff",
+     "quote": "One buyer is simply tired of being sent bad copper"
+    }
+   ],
+   "scores": {
+    "curiosity": 6,
+    "visual_clarity": 8,
+    "synergy": 5,
+    "emotion_stakes": 5,
+    "mobile_readability": 8,
+    "originality": 6,
+    "accuracy": 7
+   },
+   "strengths": [
+    "Simple shape at sunset"
+   ],
+   "weaknesses": [
+    "A sea voyage in the title and a desert in the picture"
+   ]
+  },
+  {
+   "id": "tombstone",
+   "title": "How One Letter Ruined a Name for 3,700 Years",
+   "thumbnail": {
+    "idea": "A clay letter leans in the sand like a gravestone",
+    "composition": "leaning object at dusk, low angle",
+    "text": "",
+    "image": "covers/wide-copper-tombstone.jpg",
+    "subject_box": [
+     0.27,
+     0.03,
+     0.65,
+     1
+    ]
+   },
+   "promise": "One letter decides how a man is remembered.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "hardly anyone repeats"
+    },
+    {
+     "kind": "payoff",
+     "quote": "the mud kept the accusation, and lost the answer"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 8,
+    "synergy": 8,
+    "emotion_stakes": 6,
+    "mobile_readability": 8,
+    "originality": 7,
+    "accuracy": 8
+   },
+   "strengths": [
+    "The letter is his gravestone, and the title says why"
+   ],
+   "weaknesses": [
+    "Nobody in the picture to care about"
+   ]
+  },
+  {
+   "id": "monolith-close",
+   "title": "History's Worst Merchant May Have Been Innocent",
+   "thumbnail": {
+    "idea": "The merchant looks past us with the giant letter behind him",
+    "composition": "merchant beside a giant object",
+    "text": "",
+    "image": "covers/wide-copper-monolith-close.jpg",
+    "subject_box": [
+     0,
+     0,
+     0.78,
+     1
+    ]
+   },
+   "promise": "The most famous bad merchant gets a fair hearing.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "hardly anyone repeats"
+    },
+    {
+     "kind": "payoff",
+     "quote": "But it does not show a fraud"
+    }
+   ],
+   "scores": {
+    "curiosity": 9,
+    "visual_clarity": 8,
+    "synergy": 9,
+    "emotion_stakes": 7,
+    "mobile_readability": 8,
+    "originality": 8,
+    "accuracy": 8
+   },
+   "strengths": [
+    "Now the accused has a face, and the accusation towers over him"
+   ],
+   "weaknesses": [
+    "People who do not know the meme will not know who he is"
+   ],
+   "improves": "monolith"
+  },
+  {
+   "id": "stylus-close",
+   "title": "The Line Everyone Skips in the Oldest Complaint",
+   "thumbnail": {
+    "idea": "The reed touches the clay beside a deep crack",
+    "composition": "extreme close-up of a hand",
+    "text": "",
+    "image": "covers/wide-copper-stylus-close.jpg",
+    "subject_box": [
+     0.48,
+     0.05,
+     1,
+     0.82
+    ]
+   },
+   "promise": "One overlooked line changes how the letter reads.",
+   "evidence": [
+    {
+     "kind": "setup",
+     "quote": "hardly anyone repeats"
+    },
+    {
+     "kind": "payoff",
+     "quote": "on account of one trifling mina of silver"
+    }
+   ],
+   "scores": {
+    "curiosity": 8,
+    "visual_clarity": 8,
+    "synergy": 8,
+    "emotion_stakes": 5,
+    "mobile_readability": 8,
+    "originality": 8,
+    "accuracy": 8
+   },
+   "strengths": [
+    "The hand and the crack fill the frame"
+   ],
+   "weaknesses": [
+    "Still no face"
+   ],
+   "improves": "stylus"
+  }
+ ]
+}
