@@ -13,13 +13,14 @@ def load(base):
 
 def grow(z, *flows, reach=6):
     """Soft edge pixels follow the nearer thing: each pixel takes depth and movement from its closest-to-camera neighbour."""
+    z, *flows = [np.pad(q, [(reach, reach)] * 2 + [(0, 0)] * (q.ndim - 2), "edge") for q in (z, *flows)]  # np.roll wraps, so keep the wrap out of the picture
     for _ in range(reach):  # wide enough for edges that are out of focus
         near, out = z.copy(), [f.copy() for f in flows]
         for dy, dx in ((0, 1), (0, -1), (1, 0), (-1, 0), (1, 1), (-1, -1), (1, -1), (-1, 1)):
             q = np.roll(z, (dy, dx), (0, 1)); m = q < near * .97; near[m] = q[m]
             for o, f in zip(out, flows): o[m] = np.roll(f, (dy, dx), (0, 1))[m]
         z, flows = near, out
-    return z, *flows
+    return tuple(q[reach:-reach, reach:-reach] for q in (z, *flows))
 
 
 def pull(im, z, flow, s):
