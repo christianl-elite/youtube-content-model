@@ -40,8 +40,8 @@ def endcard():
 if __name__ == "__main__":
     clips, wav, out = sys.argv[1:4]; caps, end = captions(), endcard(); r = np.random.default_rng(0)
     y, x = np.mgrid[0:HGT, 0:W]; vig = (1 - .26 * np.clip(np.hypot((x / W - .5) * 1.1, (y / HGT - .47) * 1.15) - .32, 0, 1) ** 1.3 * 2).astype("f4")[..., None]
-    grain = [r.normal(0, 3.0, (HGT, W, 1)).astype("f4") for _ in range(9)]
-    ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{HGT}", "-r", "30", "-i", "-", "-i", wav, "-vf", "scale=out_color_matrix=bt709", "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+    grain = [r.normal(0, 2.2, (HGT, W, 1)).astype("f4") for _ in range(9)]
+    ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{HGT}", "-r", "30", "-i", "-", "-i", wav, "-vf", "scale=out_color_matrix=bt709", "-c:v", "libx264", "-crf", "18", "-maxrate", "16M", "-bufsize", "32M", "-preset", "medium", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     for sid, a, b in cuts():
         p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", f"{clips}/{sid}.mp4", "-vf", "scale=in_color_matrix=bt709", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
         for f in range(a, b):

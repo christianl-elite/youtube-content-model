@@ -459,7 +459,7 @@ def s14(D):
 def s15(D):
     world((.015, .017, .022), (.012, .012, .014), 1); sv = mat("silver", (.78, .77, .74), .22, 1, bump=.35, scale=55, vary=.12, dirt=((.05, .045, .04), -.02, 1.4)); from mathutils import noise
     G = np.linspace(-.9, .9, 220); V = [(x, y, .035 * noise.fractal(Vector((x * 2.6, y * 2.6, 7)), 1, 2, 3) - .05 * math.exp(-(x * x + y * y) / .03)) for y in G for x in G]; q = np.arange(220 * 220).reshape(220, 220)
-    mesh("cloth", V, np.stack([q[:-1, :-1], q[:-1, 1:], q[1:, 1:], q[1:, :-1]], -1).reshape(-1, 4), cloth("dark", (.030, .018, .035), 2.2))
+    mesh("cloth", V, np.stack([q[:-1, :-1], q[:-1, 1:], q[1:, 1:], q[1:, :-1]], -1).reshape(-1, 4), mat("dark", (.030, .018, .035), .92, bump=.3, scale=220, vary=.18))
     path_tube([(.062 * (1 + .03 * math.sin(a * 3)) * math.cos(a), .062 * math.sin(a), -.020 + .0029 * a + .0015 * math.sin(a * 1.7)) for a in np.linspace(0, 6.2832 * 2.3, 60)], .0085, sv)  # silver was carried as coils and cut by weight
     for i, (x, y, a) in enumerate(((.105, -.05, .6), (-.10, -.075, 2.0), (.02, -.115, 1.1))): o = box((.034, .017, .012), (x, y, .004), sv, .003); o.rotation_euler = (.15, .1, a)
     l = light("AREA", (-.5, .3, .35), (0, 0, 0), 3.2, (1, .86, .68), .10); key(l, "location", [(0, (-.55, .2, .3)), (D, (.35, .42, .42))]); light("AREA", (.4, -.4, .5), (0, 0, 0), 1.0, (.45, .62, 1), .25); light("AREA", (0, .6, .25), (0, 0, 0), 2.2, (1, .7, .45), .3)
