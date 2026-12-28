@@ -18,10 +18,10 @@
     "text": "",
     "image": "covers/copper-monolith.jpg",
     "subject_box": [
-     0.2,
-     0.17,
+     0.25,
+     0.25,
      0.8,
-     0.76
+     0.86
     ]
    },
    "promise": "An insulted customer writes something that never goes away.",
@@ -48,22 +48,22 @@
     "The title says who, the picture shows how badly it went"
    ],
    "weaknesses": [
-    "The man is small, dark and faceless"
+    "The man is dark and faceless"
    ]
   },
   {
    "id": "doorway",
    "title": "The Complaints Were Found in His House",
    "thumbnail": {
-    "idea": "A merchant in a lit doorway offers a green ingot",
+    "idea": "A merchant in a lit doorway offers a copper ingot",
     "composition": "single figure front on, framed by a door",
     "text": "",
     "image": "covers/copper-doorway.jpg",
     "subject_box": [
-     0.23,
-     0.28,
-     0.77,
-     0.88
+     0.32,
+     0.33,
+     0.7,
+     1
     ]
    },
    "promise": "A merchant is caught out by what was in his own home.",
@@ -90,22 +90,22 @@
     "The title is a full mystery in seven words"
    ],
    "weaknesses": [
-    "The ingot does not read as copper without help"
+    "The ingot could be a dish of food at phone size"
    ]
   },
   {
    "id": "stylus",
    "title": "\"What Do You Take Me For?\"",
    "thumbnail": {
-    "idea": "A fist drives a reed into wet clay",
+    "idea": "A hand presses a reed into a clay letter",
     "composition": "diagonal close-up of a hand",
     "text": "",
     "image": "covers/copper-stylus.jpg",
     "subject_box": [
      0.45,
-     0.04,
+     0.27,
      1,
-     0.55
+     0.63
     ]
    },
    "promise": "Someone writes a furious letter in clay.",
@@ -144,10 +144,10 @@
     "text": "",
     "image": "covers/copper-messenger.jpg",
     "subject_box": [
-     0.24,
+     0.22,
      0.28,
-     0.82,
-     0.83
+     0.75,
+     0.86
     ]
    },
    "promise": "Men risk their lives for a refund and fail.",
@@ -174,7 +174,7 @@
     "Real danger over an ordinary problem"
    ],
    "weaknesses": [
-    "The bag looks like a glove at phone size"
+    "Walking away alone says sad before it says cheated"
    ]
   },
   {
@@ -186,10 +186,10 @@
     "text": "",
     "image": "covers/copper-tombstone.jpg",
     "subject_box": [
-     0.3,
-     0.22,
-     0.75,
-     0.76
+     0.2,
+     0.24,
+     0.9,
+     0.83
     ]
    },
    "promise": "A letter survives while everything around it is lost.",
@@ -228,10 +228,10 @@
     "text": "",
     "image": "covers/copper-monolith-close.jpg",
     "subject_box": [
-     0.08,
-     0.08,
-     0.92,
-     0.84
+     0.1,
+     0.04,
+     0.97,
+     0.95
     ]
    },
    "promise": "An insulted customer writes something that never goes away.",
@@ -266,15 +266,15 @@
    "id": "stylus-close",
    "title": "\"What Do You Take Me For?\"",
    "thumbnail": {
-    "idea": "The clay cracks under the reed",
+    "idea": "The clay cracks where the reed touches it",
     "composition": "extreme close-up of a hand",
     "text": "",
     "image": "covers/copper-stylus-close.jpg",
     "subject_box": [
-     0.4,
-     0,
+     0.45,
+     0.27,
      1,
-     0.62
+     0.63
     ]
    },
    "promise": "Someone writes a furious letter in clay.",
@@ -301,7 +301,7 @@
     "The cracks show the anger"
    ],
    "weaknesses": [
-    "Still no merchant"
+    "Still no merchant, and very close to the first version"
    ],
    "improves": "stylus"
   }

@@ -18,10 +18,10 @@
     "text": "",
     "image": "covers/statue-seabed.jpg",
     "subject_box": [
-     0.25,
-     0.15,
-     0.75,
-     0.8
+     0.24,
+     0.24,
+     0.74,
+     0.85
     ]
    },
    "promise": "A city recalls its exiles and misses the one under the sea.",
@@ -48,7 +48,7 @@
     "The title sounds like politics until you see who is missing"
    ],
    "weaknesses": [
-    "He looks like a swimmer at phone size"
+    "Green on green, so he fades into the water at phone size"
    ]
   },
   {
@@ -60,10 +60,10 @@
     "text": "",
     "image": "covers/statue-toppling.jpg",
     "subject_box": [
-     0.1,
-     0.15,
+     0.05,
+     0.3,
      1,
-     0.9
+     0.82
     ]
    },
    "promise": "A dead champion kills someone.",
@@ -90,7 +90,7 @@
     "A moment before something terrible"
    ],
    "weaknesses": [
-    "The man is lost in the dark"
+    "Both figures are small"
    ]
   },
   {
@@ -102,10 +102,10 @@
     "text": "",
     "image": "covers/statue-defendant.jpg",
     "subject_box": [
+     0.24,
      0.25,
-     0.15,
-     0.75,
-     0.83
+     0.82,
+     0.9
     ]
    },
    "promise": "A statue stands trial.",
@@ -129,7 +129,7 @@
     "accuracy": 9
    },
    "strengths": [
-    "The title is a joke with a straight face"
+    "The title is a plain fact that turns strange when you see him"
    ],
    "weaknesses": [
     "Seven small channels already use the trial as their title"
@@ -144,10 +144,10 @@
     "text": "",
     "image": "covers/statue-net.jpg",
     "subject_box": [
-     0.2,
-     0.17,
-     0.7,
-     0.73
+     0,
+     0.33,
+     1,
+     0.82
     ]
    },
    "promise": "Something from the sea ends a famine.",
@@ -186,10 +186,10 @@
     "text": "",
     "image": "covers/statue-empty-base.jpg",
     "subject_box": [
-     0.2,
-     0.27,
-     0.8,
-     0.78
+     0.05,
+     0.37,
+     0.84,
+     0.83
     ]
    },
    "promise": "A punishment is followed by a famine.",
@@ -216,22 +216,22 @@
     "You look for who is missing"
    ],
    "weaknesses": [
-    "The broken feet are invented and take a second to read"
+    "It could be any block of stone"
    ]
   },
   {
    "id": "face-seabed",
    "title": "They Brought Back Every Exile but One",
    "thumbnail": {
-    "idea": "A bronze face with blank green eyes looks up from the sea floor",
+    "idea": "A bronze face with blank eyes looks up from the sea floor",
     "composition": "face close-up underwater",
     "text": "",
     "image": "covers/statue-face-seabed.jpg",
     "subject_box": [
-     0.15,
-     0.15,
-     0.85,
-     0.78
+     0.26,
+     0.35,
+     0.74,
+     0.8
     ]
    },
    "promise": "A city recalls its exiles and misses the one under the sea.",
@@ -258,7 +258,7 @@
     "A face at the bottom of the sea explains itself and the title makes it stranger"
    ],
    "weaknesses": [
-    "No sign yet that he killed someone"
+    "The face is close in color to the water, so it needs the light on it"
    ],
    "improves": "seabed"
   },
@@ -266,15 +266,15 @@
    "id": "toppling-close",
    "title": "The Champion Who Killed a Man After Death",
    "thumbnail": {
-    "idea": "The statue fills the frame as the man looks up",
+    "idea": "The statue comes down on the man as he throws up a hand",
     "composition": "two figures, tight diagonal",
     "text": "",
     "image": "covers/statue-toppling-close.jpg",
     "subject_box": [
      0,
-     0.05,
-     0.85,
-     0.95
+     0.18,
+     1,
+     1
     ]
    },
    "promise": "A dead champion kills someone.",

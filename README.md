@@ -7,7 +7,7 @@ Plans faceless YouTube videos packaging first: research, concept, title and thum
 | `10-instructions/11-brief` | The brief Claude follows, stage by stage |
 | `20-engine/21-packaging` | Research, scoring, thumbnail checks and feedback, with settings in `config.json` |
 | `30-animation/31-never-say-sorry` | Episode one's 3D scenes, captions, sound and edit scripts, plus `covers.py` for covers |
-| `30-animation/34-ancient-history-covers` | Draws the ancient history covers: `node render_covers.js` (needs Playwright) |
+| `30-animation/34-ancient-history-covers` | Renders the ancient history covers in 3D, vertical and wide (see below) |
 | `40-data` | Packages, results, research snapshots and narration scripts |
 
 ## Commands
@@ -22,6 +22,19 @@ python packaging.py promise ../../40-data/41-packages/41.01-never-say-sorry.json
 python feedback.py report
 python -m unittest
 ```
+
+## Rendering the ancient history covers
+
+Run in `30-animation/34-ancient-history-covers`. Needs `pip install bpy numpy scipy` and the human body data (MakeHuman, CC0), which is not in Git. Only its data files are read, no code from the package is run.
+
+```
+mkdir -p /tmp/mh/ara3d-data && curl -s https://registry.npmjs.org/ara3d-data/-/ara3d-data-1.4.0.tgz | tar xz -C /tmp/mh/ara3d-data
+python human.py                                        # self-check of the body data
+python covers.py OUTDIR both --draft                   # quick look at every cover
+python covers.py ../../40-data/41-packages/covers wide # final wide covers, about a minute each on four cores
+```
+
+Set `HUMAN_DATA` to the package's `assets` folder if it is somewhere else.
 
 ## Not in Git
 

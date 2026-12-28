@@ -18,10 +18,10 @@
     "text": "",
     "image": "covers/nose-bandaged.jpg",
     "subject_box": [
-     0.17,
-     0.15,
-     0.85,
-     0.85
+     0.22,
+     0.24,
+     0.78,
+     0.7
     ]
    },
    "promise": "A mutilated man has lied about who did it.",
@@ -55,15 +55,15 @@
    "id": "seven-thousand",
    "title": "He Let 7,000 of His Own Men Die",
    "thumbnail": {
-    "idea": "A robed man in a gate looks down on a dark crowd",
+    "idea": "A bandaged man in a great gate looks down on a crowd",
     "composition": "one figure above many",
     "text": "",
     "image": "covers/nose-seven-thousand.jpg",
     "subject_box": [
      0.3,
-     0.3,
+     0.36,
      0.7,
-     0.7
+     0.72
     ]
    },
    "promise": "A man lets his own side be killed for a reason.",
@@ -90,7 +90,7 @@
     "A number with a moral problem in it"
    ],
    "weaknesses": [
-    "He has no face and the crowd is a black block"
+    "He is small, so the bandage is hard to see"
    ]
   },
   {
@@ -102,10 +102,10 @@
     "text": "",
     "image": "covers/nose-gate-ajar.jpg",
     "subject_box": [
-     0.27,
-     0.27,
-     0.73,
-     0.85
+     0.12,
+     0.06,
+     0.9,
+     1
     ]
    },
    "promise": "A city is betrayed from the inside.",
@@ -136,21 +136,21 @@
    ]
   },
   {
-   "id": "mule",
-   "title": "A Mule Doomed the City of Babylon",
+   "id": "blade",
+   "title": "One Blade Ended a 19-Month Siege",
    "thumbnail": {
-    "idea": "A mule and her foal stand by a blue wall",
-    "composition": "animals side on, sunset",
+    "idea": "A blade, cut hair and a strip of linen on a table",
+    "composition": "objects from above, no person",
     "text": "",
-    "image": "covers/nose-mule.jpg",
+    "image": "covers/nose-blade.jpg",
     "subject_box": [
-     0.13,
-     0.22,
-     1,
-     0.8
+     0.05,
+     0.1,
+     0.8,
+     1
     ]
    },
-   "promise": "A mule giving birth starts the fall of Babylon.",
+   "promise": "A single blade does what an army could not.",
    "evidence": [
     {
      "kind": "setup",
@@ -158,23 +158,23 @@
     },
     {
      "kind": "payoff",
-     "quote": "Then one of Zopyrus's mules gave birth"
+     "quote": "He cut off his own nose and ears, shaved his head, and whipped himself"
     }
    ],
    "scores": {
     "curiosity": 8,
     "visual_clarity": 7,
-    "synergy": 8,
-    "emotion_stakes": 5,
-    "mobile_readability": 7,
-    "originality": 8,
+    "synergy": 7,
+    "emotion_stakes": 6,
+    "mobile_readability": 6,
+    "originality": 7,
     "accuracy": 8
    },
    "strengths": [
-    "Nobody expects the mule"
+    "It shows the moment after and leaves the rest to you"
    ],
    "weaknesses": [
-    "It plays as comedy, which the story is not"
+    "Three objects take a second to add up"
    ]
   },
   {
@@ -186,10 +186,10 @@
     "text": "",
     "image": "covers/nose-king.jpg",
     "subject_box": [
-     0.18,
-     0.13,
-     0.82,
-     0.92
+     0.2,
+     0.25,
+     0.75,
+     0.86
     ]
    },
    "promise": "A king wins and wishes he had not paid the price.",
@@ -223,15 +223,15 @@
    "id": "bandaged-gate",
    "title": "He Blamed His King for This",
    "thumbnail": {
-    "idea": "The bandaged man in the heat outside the city",
-    "composition": "face close-up, desert light",
+    "idea": "The bandaged man in the sun, a blue gate behind him",
+    "composition": "face close-up, daylight, blue gate behind",
     "text": "",
     "image": "covers/nose-bandaged-gate.jpg",
     "subject_box": [
-     0.17,
-     0.15,
-     0.85,
-     0.85
+     0.22,
+     0.24,
+     0.78,
+     0.7
     ]
    },
    "promise": "A mutilated man has lied about who did it.",
@@ -255,10 +255,10 @@
     "accuracy": 9
    },
    "strengths": [
-    "The desert light puts him in the ancient world and lifts the bandages off the background"
+    "The gate and the sunlight put him in the ancient world and lift the bandages off the background"
    ],
    "weaknesses": [
-    "The stain may be softened by YouTube if it looks bloodier in the final art"
+    "The linen and the pale gate opening are nearly the same color at phone size"
    ],
    "improves": "bandaged"
   },
@@ -266,15 +266,15 @@
    "id": "seven-thousand-close",
    "title": "He Let 7,000 of His Own Men Die",
    "thumbnail": {
-    "idea": "The bandaged man fills the gate above the crowd",
+    "idea": "The bandaged man fills the gate above one watcher",
     "composition": "one large figure front on above many",
     "text": "",
     "image": "covers/nose-seven-thousand-close.jpg",
     "subject_box": [
+     0.25,
      0.2,
-     0.27,
-     0.8,
-     0.87
+     0.77,
+     0.92
     ]
    },
    "promise": "A man lets his own side be killed for a reason.",
