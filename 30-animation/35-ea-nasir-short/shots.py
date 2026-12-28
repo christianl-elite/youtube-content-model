@@ -205,7 +205,7 @@ def reed_mat(x=0, y=0):
 
 def s04a(D):
     world((.02, .02, .025), (.04, .025, .015), 1); ground(6, plaster((.22, .14, .085)), .01, 3); reed_mat(); c = bad_copper()
-    drops = ((-.20, .14, .055, .12, .3), (.19, .05, .06, .48, 1.4), (-.05, -.20, .055, .86, 2.2), (.02, .06, .165, 1.30, 3.3))
+    drops = ((-.20, .14, .055, .12, .3), (.19, .05, .06, .48, 1.4), (-.05, -.20, .055, .86, 2.2), (.02, .06, .118, 1.30, 3.3))
     for x, y, z, t, a in drops:
         o = ingot((x, y, z), c, 1.12, a); o.scale = tuple(np.array(o.scale) * RNG.uniform(.85, 1.1, 3)); P, R = [], []
         for q in np.arange(0, D + .2, .0333):  # fall, one low bounce, settle
