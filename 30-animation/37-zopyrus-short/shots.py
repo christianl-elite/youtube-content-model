@@ -404,7 +404,7 @@ def s11a(D):
 
 def field(n, deep, wide, seed=4):
     """Where they stood: shields, spears and cloaks on the sand, one set for each group of men. No bodies are shown."""
-    ea.desert((14, 190, 15)); bpy.data.objects.remove(bpy.data.objects["ground"]); ground(170, C.sand((.40, .25, .14)), .10, .16, 420, (0, 62, 0), .006); r = np.random.default_rng(seed); land = BVHTree.FromObject(bpy.data.objects["ground"], bpy.context.evaluated_depsgraph_get()); rim = mat("rim", (.40, .24, .10), .4, 1)
+    ea.desert((14, 190, 15)); next(o for o in bpy.data.objects if o.name.startswith("Sphere")).visible_shadow = False; bpy.data.objects.remove(bpy.data.objects["ground"]); ground(170, C.sand((.40, .25, .14)), .10, .16, 420, (0, 62, 0), .006); r = np.random.default_rng(seed); land = BVHTree.FromObject(bpy.data.objects["ground"], bpy.context.evaluated_depsgraph_get()); rim = mat("rim", (.40, .24, .10), .4, 1)
     S = [shield(mat("face", c, q, k, bump=.4, scale=20, vary=.35), rim) for c, q, k in (((.42, .22, .08), .4, 1), ((.20, .03, .02), .7, 0), ((.30, .20, .10), .8, 0))]; P = shaft((0, 0, -.35), (0, 0, 1.75), mat("shaft", (.10, .05, .025), .7), mat("point", (.45, .28, .12), .35, 1)); from mathutils import noise
     G = np.linspace(-.6, .6, 40); q = np.arange(1600).reshape(40, 40); K = [mesh("cloak", [(x * 1.1, y * .7 * (1 + .3 * math.sin(x * 4 + i)), .05 + .13 * abs(noise.fractal(Vector((x * 2.4, y * 3, i * 7)), 1, 2, 3)) - .14 * (max(abs(x), abs(y)) > .55)) for y in G for x in G], np.stack([q[:-1, :-1], q[:-1, 1:], q[1:, 1:], q[1:, :-1]], -1).reshape(-1, 4), cloth("cloak", c, .4)) for i, c in enumerate(((.16, .03, .025), (.10, .08, .06), (.07, .08, .12)))]
     def put(o, x, y, z, e, p=None): c = o.copy(); bpy.context.scene.collection.objects.link(c); c.location, c.rotation_euler = (x, y, z), e; return c
@@ -412,7 +412,7 @@ def field(n, deep, wide, seed=4):
         y = deep[0] + (deep[1] - deep[0]) * r.random() ** .8; x = r.uniform(-1, 1) * wide * (1 + y * .30); h = land.ray_cast(Vector((x, y, 9)), Vector((0, 0, -1)))[0]; z = h.z if h else 0; k = i % 3; a = r.uniform(0, 6.28)
         if k == 0 and abs(x) > .25: put(P, x, y, z, (r.normal(0, .22), r.normal(0, .22), a))
         elif k == 1: e = (r.normal(0, .14), r.normal(0, .14), a) if r.random() < .75 else (1.25, r.normal(0, .2), a); [put(o, x, y, z + (.02 if e[0] < 1 else .24), e) for o in S[r.integers(3)]]
-        else: put(K[r.integers(3)], x, y, z + .02, (0, 0, a))
+        else: put(K[r.integers(3)], x, y, max((q.z for q in (land.ray_cast(Vector((x + .5 * math.cos(t), y + .5 * math.sin(t), 9)), Vector((0, 0, -1)))[0] for t in range(6)) if q), default=z) + .02, (0, 0, a))  # on the highest ground under it
     for o in [P, *K, *sum(S, [])]: o.hide_render = True
     light("SUN", (3, 14, 3.6), (0, 0, 0), 5, (1, .60, .32), 1.2); light("AREA", (-3, -4, 4), (0, 3, 0), 260, (.72, .66, .85), 2.5)
 
