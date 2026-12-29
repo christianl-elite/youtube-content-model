@@ -12,13 +12,21 @@ STARTS = [
     ("18b", "and sacrificed to him"), ("19a", "The story was written down"), ("19b", "after his victories."), ("19c", "Nobody can prove the trial."), ("20a", "But in Thasos,"),
     ("20b", "archaeologists found"), ("20c", "and near it, a stone box"), ("21a", "Four centuries"), ("21b", "people were still"),
 ]
-TIMING = json.loads((pathlib.Path(__file__).parent / "timing.json").read_text())
-LAST = round((TIMING[-1][3] + .45) * 30)  # the picture cuts to black here
+HERE = pathlib.Path(__file__).parent
+TIMING = json.loads((HERE / "timing.json").read_text())
+RENDERED = json.loads((HERE / "timing_rendered.json").read_text())  # the voice timing the pictures were rendered for
+last = lambda timing: round((timing[-1][3] + .45) * 30)
+LAST = last(TIMING)  # the picture cuts to black here
 END = LAST + 66  # after a beat of black, the channel name
 
 
-def cuts():
+def cuts(timing=TIMING):
     """[(shot, first video frame, end frame)] at 30 frames a second"""
-    at = {p[1]: p[2] for p in TIMING}
-    first = [round(max(at[p] - .07, 0) * 30) for _, p in STARTS] + [LAST]
+    at = {p[1]: p[2] for p in timing}
+    first = [round(max(at[p] - .07, 0) * 30) for _, p in STARTS] + [last(timing)]
     return [(s, a, b) for (s, _), a, b in zip(STARTS, first, first[1:])]
+
+
+KEEP = {}  # shots whose first frames keep their speed when a new voice stretches them; read by retime.py
+rendered_length = {s: b - a for s, a, b in cuts(RENDERED)}
+pace = {s: (b - a) / rendered_length[s] for s, a, b in cuts()}  # above 1: slower than rendered

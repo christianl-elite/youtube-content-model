@@ -55,7 +55,7 @@ python compose.py CLIPS mix.wav ea-nasir.mp4
 
 Only every second to sixth picture is rendered. `tween.py` moves each pixel along the movement Blender reports to make the ones between. `worker.sh CLIPS shot...` sets up a fresh Linux machine and does its share, so shots can be split over machines.
 
-To use your own recording, replace `voice.wav` and put the start and end of each phrase in `timing.json`. The cuts and captions follow; shots that became longer need `render.py` again.
+To use a recording, replace `voice.wav` and put the start and end of each phrase in `timing.json`. The cuts, captions and sound follow. Then run `python retime.py CLIPS FITTED` and give `FITTED` to `compose.py`: it stretches the finished clips to the new cuts, so nothing is rendered again. `timing_rendered.json` holds the voice timing the clips were made for; replace it too if you do render again.
 
 ## Rendering the Theagenes statue short
 
@@ -71,6 +71,10 @@ python ../35-ea-nasir-short/compose.py CLIPS mix.wav theagenes-statue.mp4
 ```
 
 Pictures are drawn at three quarters of full size and enlarged when the film is joined; set `SCALE=100` for full size at about twice the time.
+
+Six shots tear around hands, feet and thin edges when the pictures in between are filled in. Draw those in full before `shots.sh`, from the shared folder with the same `PYTHONPATH`, `SCALE=75` and `SAMPLES=10`: `python render.py KEYS 02c --extra=0-52`, and the same for 03 (0-101), 09b (0-79), 11b (0-51), 12b (0-51) and 14a (0-48).
+
+A recording is fitted as for the Ea-nasir short: new `voice.wav` and `timing.json`, then `python ../35-ea-nasir-short/retime.py CLIPS FITTED`, `mix.py` and `compose.py FITTED`.
 
 ## Not in Git
 
