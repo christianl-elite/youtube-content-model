@@ -8,6 +8,7 @@ Plans faceless YouTube videos packaging first: research, concept, title and thum
 | `20-engine/21-packaging` | Research, scoring, thumbnail checks and feedback, with settings in `config.json` |
 | `30-animation/31-never-say-sorry` | Episode one's 3D scenes, captions, sound and edit scripts, plus `covers.py` for covers |
 | `30-animation/34-ancient-history-covers` | Renders the ancient history covers in 3D, vertical and wide (see below) |
+| `30-animation/35-ea-nasir-short` | The Ea-nasir short: guide voice, 36 shots, in-between pictures, sound and captions (see below) |
 | `40-data` | Packages, results, research snapshots and narration scripts |
 
 ## Commands
@@ -35,6 +36,25 @@ python covers.py ../../40-data/41-packages/covers wide # final wide covers, abou
 ```
 
 Set `HUMAN_DATA` to the package's `assets` folder if it is somewhere else.
+
+## Rendering the Ea-nasir short
+
+Run in `30-animation/35-ea-nasir-short`, with the body data from the section above. Needs `pip install bpy numpy scipy pillow soundfile OpenEXR opencv-python-headless`, plus `kokoro-onnx` for the guide voice.
+
+```
+python narration.py MODEL_DIR        # guide voice and timing.json; skip it when you use a recording
+python shots.py                      # cuts and number of pictures to render
+python render.py KEYS                # every key picture; add shot ids to do part of the film, --still for one test picture per shot
+for s in "04a 0-74" "06a 0-71" "06b 0-60" "07 0-70" "09b 6-33" "11b 0-92"; do set -- $s; python render.py KEYS $1 --extra=$2; done  # fast movement: every picture drawn
+python render.py KEYS --moves        # depth and movement for the pictures in between
+python clip.py KEYS CLIPS            # fills in 30 pictures a second, one clip per shot
+python sound.py mix.wav
+python compose.py CLIPS mix.wav ea-nasir.mp4
+```
+
+Only every second to sixth picture is rendered. `tween.py` moves each pixel along the movement Blender reports to make the ones between. `worker.sh CLIPS shot...` sets up a fresh Linux machine and does its share, so shots can be split over machines.
+
+To use a recording, replace `voice.wav` and put the start and end of each phrase in `timing.json`. The cuts, captions and sound follow. Then run `python retime.py CLIPS FITTED` and give `FITTED` to `compose.py`: it stretches the finished clips to the new cuts, so nothing is rendered again. `timing_rendered.json` holds the voice timing the clips were made for; replace it too if you do render again.
 
 ## Not in Git
 
