@@ -21,10 +21,21 @@ def gold():
 
 
 # ---------- people ----------
-def bandaged(pose, face={}, **k):
-    """Zopyrus afterwards: the wound itself is always under linen."""
+def wraps(f):
+    """The bandage objects of a figure, and the matrix that takes them from head space to the scene."""
+    return [o for o in f.objs if o.name.startswith("band")], B4(f.mats[H.BONES["head"]], f.frame)
+
+
+def bandaged(pose, face={}, still=[], **k):
+    """Zopyrus afterwards: the wound itself is always under linen, wrapped once and then carried by the head."""
     old, C.ZOP = C.ZOP, {**C.ZOP, **face}
-    f = C.zopyrus(pose, WINE, **k); C.ZOP = old; return f
+    get = lambda o: np.array([(*v.co, 1) for v in o.data.vertices])
+    if not still:
+        state = stage.RNG.bit_generator.state; g = C.zopyrus({**STAND, "head": (5, -7, 0), "neck01": (4, 0, 0)}, WINE); stage.RNG.bit_generator.state = state; W, M = wraps(g); still += [get(o) @ np.linalg.inv(M).T for o in W]
+        for o in g.objs: bpy.data.objects.remove(o)
+    f = C.zopyrus(pose, WINE, **k); C.ZOP = old; W, M = wraps(f); assert len(W) == len(still) == 5
+    for o, v in zip(W, still): o.data.vertices.foreach_set("co", (v @ M.T)[:, :3].astype("f4").ravel()); o.data.update()
+    return f
 
 
 def whole(pose, face={}, **k):
@@ -295,7 +306,7 @@ def s05b(D):
 
 def s06a(D):
     tent_inside(); T = {**STAND}
-    moving(lambda p: whole(*p), [({**T, "head": (-6, -8, 0)}, {}), ({**T, "head": (4, 0, 0)}, {"x:eyebrows-left-down": .5, "x:eyebrows-right-down": .5}), ({**T, "head": (15, 4, 0)}, {"x:eyebrows-left-down": .9, "x:eyebrows-right-down": .9})], [0, D * .5, D * .9]).move()
+    moving(lambda p: whole(*p), [({**T, "head": (-6, -8, 0)}, {}), ({**T, "head": (4, 0, 0)}, {"x:eyebrows-left-down": .5, "x:eyebrows-right-down": .5}), ({**T, "head": (8, 4, 0)}, {"x:eyebrows-left-down": .9, "x:eyebrows-right-down": .9})], [0, D * .5, D * .9]).move()
     light("AREA", (.55, -.9, 1.0), (0, 0, 1.5), 20, (1, .52, .22), .22); light("AREA", (-1.3, .8, 2.1), (0, 0, 1.5), 24, (.35, .5, 1), .5)
     cam(D, ((-.18, -1.12, 1.50), (0, 0, 1.53)), ((-.04, -.86, 1.50), (0, 0, 1.545)), 54, (0, -.13, 1.55), 2.8)
 
@@ -564,7 +575,10 @@ def s19b(D):
 
 
 def s20(D):
-    ea.dig(); l = light("SPOT", (-.9, -.6, 1.9), (-.5, .5, 0), 150, (1, .80, .55), .05, angle=22)
+    ea.dig(); g = bpy.data.objects["ground"]; land = BVHTree.FromObject(g, bpy.context.evaluated_depsgraph_get())
+    for o in bpy.context.scene.objects:  # pebbles half sunk in the earth
+        if o.name.startswith("ingot"): o.location.z = land.ray_cast(Vector((o.location.x, o.location.y, 5)), Vector((0, 0, -1)))[0].z + .3 * o.scale.z
+    l = light("SPOT", (-.9, -.6, 1.9), (-.5, .5, 0), 150, (1, .80, .55), .05, angle=22)
     key(l, "rotation_euler", [(D * i / 12, (Vector((-.55 + 1.15 * i / 12, .55 - .5 * i / 12 + .35 * math.sin(i * .9), 0)) - l.location).to_track_quat("-Z", "Y").to_euler()) for i in range(13)]); light("AREA", (1.2, 1.4, 1.4), (0, .3, 0), 7, (.45, .6, 1), .7)
     cam(D, ((-.05, -.95, 1.50), (.02, .30, .0)), ((.08, -.80, 1.30), (.03, .32, .0)), 40, (0, .2, .03), 6)
 
