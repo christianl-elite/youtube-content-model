@@ -312,7 +312,7 @@ def s05b(D):
 
 def s06a(D):
     tent_inside(); T = {**STAND}
-    moving(lambda p: whole(*p), [({**T, "head": (-6, -8, 0)}, {}), ({**T, "head": (4, 0, 0)}, {"x:eyebrows-left-down": .5, "x:eyebrows-right-down": .5}), ({**T, "head": (8, 4, 0)}, {"x:eyebrows-left-down": .9, "x:eyebrows-right-down": .9})], [0, D * .5, D * .9]).move()
+    moving(lambda p: whole(*p), [({**T, "head": (-6, -8, 0)}, {}), ({**T, "head": (-1, 0, 0)}, {"x:eyebrows-left-down": .5, "x:eyebrows-right-down": .5}), ({**T, "head": (0, 4, 0)}, {"x:eyebrows-left-down": .9, "x:eyebrows-right-down": .9})], [0, D * .5, D * .9]).move()
     light("AREA", (.55, -.9, 1.0), (0, 0, 1.5), 20, (1, .52, .22), .22); light("AREA", (-1.3, .8, 2.1), (0, 0, 1.5), 24, (.35, .5, 1), .5)
     cam(D, ((-.18, -1.12, 1.50), (0, 0, 1.53)), ((-.04, -.86, 1.50), (0, 0, 1.545)), 54, (0, -.13, 1.55), 2.8)
 
