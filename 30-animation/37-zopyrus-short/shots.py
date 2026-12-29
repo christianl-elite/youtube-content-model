@@ -35,6 +35,12 @@ def bandaged(pose, face={}, still=[], **k):
         for o in g.objs: bpy.data.objects.remove(o)
     f = C.zopyrus(pose, WINE, **k); C.ZOP = old; W, M = wraps(f); assert len(W) == len(still) == 5
     for o, v in zip(W, still): o.data.vertices.foreach_set("co", (v @ M.T)[:, :3].astype("f4").ravel()); o.data.update()
+    linen = W + [o for o in f.objs if o.name.startswith("cap")]
+    for o in linen:  # weave and stain stick to the cloth instead of staying behind when the head moves
+        o.data.attributes.new("rest", "FLOAT_VECTOR", "POINT").data.foreach_set("vector", get(o)[:, :3].astype("f4").ravel())
+    for m in {o.data.materials[0] for o in linen}:
+        t = m.node_tree; a = t.nodes.new("ShaderNodeAttribute"); a.attribute_name = "rest"
+        for l in [l for l in t.links if l.from_node.type == "TEX_COORD"]: t.links.new(a.outputs["Vector"], l.to_socket)
     return f
 
 
