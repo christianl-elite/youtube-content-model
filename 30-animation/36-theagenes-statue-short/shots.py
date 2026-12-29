@@ -70,7 +70,7 @@ def s04b(D):
     top = h + np.array([.0, -.012, .0]) - a * .14; T = np.arange(0, D + .2, 1 / 30)
     def fall(t):  # coils drop out one after the other
         s = np.linspace(0, 1, 150); u = np.clip(t / (D * .7), 0, 1); open_ = np.clip(u * 1.5 - s * .5, 0, 1) ** 2; ang = s * TAU * 4.2; r = .075 * (1 - open_)
-        return np.stack([top[0] + r * np.cos(ang) * np.minimum(s * 9, 1) + .02 * np.sin(s * 7 + t * 3) * open_, top[1] + r * .35 * np.sin(ang), top[2] - .09 * np.minimum(s * 9, 1) * (1 - open_) + r * np.sin(ang) * np.minimum(s * 9, 1) - open_ * s * min(top[2] - .02, .95)], -1)
+        return np.stack([top[0] + r * np.cos(ang) * np.minimum(s * 9, 1) + .02 * np.sin(s * 7 + t * 3) * open_ * np.minimum(s * 9, 1), top[1] + r * .35 * np.sin(ang), top[2] - .09 * np.minimum(s * 9, 1) * (1 - open_) + r * np.sin(ang) * np.minimum(s * 9, 1) - open_ * s * min(top[2] - .02, .95)], -1)
     o = grid(tube(fall(0), np.linspace(.0085, .004, 150)), lash, "whip"); soft(o, [(t, tube(fall(t), np.linspace(.0085, .004, 150))) for t in T[::STEP[0]]])
     light("AREA", (-1.1, -1.0, 1.0), tuple(h), 20, (1, .58, .28), .3)
     c = Vector(h); cam(D, (c + Vector((-.25, -.98, .10)), c + Vector((.03, 0, -.10))), (c + Vector((-.15, -.86, .02)), c + Vector((.02, 0, -.14))), 44, c, 4)
@@ -105,7 +105,7 @@ def whipping(D, times, targets=HATER, end=None):
 
 def s05b(D):
     square(); plinth(); raised(math.pi / 2); whipping(D, [("b", 0), ("b", .12), ("u", .28), ("h", .42), ("l", .58), ("l", .74), ("b", max(1.0, D + .05))])
-    cam(D, ((.95, -4.5, .85), (.62, 0, 1.75)), ((.85, -4.1, .85), (.62, 0, 1.78)), 36, (.8, 0, 1.6), 6)
+    cam(D, ((1.1, -4.7, .85), (.82, 0, 1.75)), ((1.0, -4.3, .85), (.82, 0, 1.78)), 36, (.8, 0, 1.6), 6)
 
 
 def s06a(D):
@@ -117,9 +117,10 @@ def s06a(D):
         q = {**base, **H.curl(v, "L", (12, 16, 10)), **H.curl(v, "R", (30, 34, 20)), "spine02": (lean, 0, 0), "neck01": (neck, 0, 0), "head": (neck, 0, 0), "upperleg01.L": (-20 - bend, 0, 6), "lowerleg01.L": (14 + 2 * bend, 0, 0), "lowerleg01.R": (10 + bend, 0, 0)}
         return {"face": face, "pose": H.reach(v, H.reach(v, q, "L", l, (1, -.5, 0)), "R", r, (-1, -.5, 0))}
     P = [pose((2.2, 1.6, 2.0), (-2.4, 2.6, 2.4), 4, -8, 0), pose((2.2, 1.8, 2.2), (-2.4, 3.0, 2.4), 0, -14, .2), pose((1.9, 6.6, 4.0), (-2.2, 6.2, 3.4), -8, -18, 1, 8), pose((1.5, 8.6, 3.6), (-1.8, 8.4, 3.2), -16, -20, 1, 18)]
+    path_tube([(1.25 + .3 * math.sin(q * 2.2), -.75 - .10 * q + .12 * math.sin(q * 4), .010) for q in np.linspace(0, 3, 40)], .006, lash_mat())  # he has let go of the whip
     mix = lambda q: {k: HATER.get(k, 0) * (1 - q) + SCARED.get(k, 0) * q for k in {**HATER, **SCARED}}
     moving(lambda p: hater(p["pose"], mix(p["face"])), P, [0, t0, t0 + (D - t0) * .45, D]).move(STAGE, math.radians(-82))
-    cam(D, ((.95, -4.3, .80), (.72, 0, 1.75)), ((.90, -3.5, .75), (.78, 0, 1.72)), 36, (.8, 0, 1.7), 6)
+    cam(D, ((1.1, -4.4, .80), (.86, 0, 1.75)), ((1.0, -3.7, .75), (.90, 0, 1.72)), 36, (.8, 0, 1.7), 6)
 
 
 def dust(D, at, n=60, spread=1.2):
@@ -398,9 +399,9 @@ def s17a(D):
 
 def s17b(D):
     C.statue_net(False); o = bpy.context.scene.objects; f = next(q for q in o if q.name.startswith("root")); z = f.location.z; n = o["net"]; bpy.data.objects.remove(o["sea"]); rise_ = [(t, 1 - (1 - min(t / (D * .75), 1)) ** 2) for t in np.arange(0, D + .3, .1)]
-    key(f, "location", [(t, (f.location.x, f.location.y, z - .62 * (1 - s))) for t, s in rise_]); key(n, "location", [(t, (0, 0, -.40 * (1 - s))) for t, s in rise_]); sea_top(D, at=(0, 24, .09), amp=.07, seed=4, m=mat("water", (.012, .05, .065), .06, bump=.25, scale=14))
+    key(f, "location", [(t, (f.location.x, f.location.y, z - .10 - .52 * (1 - s))) for t, s in rise_]); key(n, "location", [(t, (0, 0, -.05 - .35 * (1 - s))) for t, s in rise_]); sea_top(D, at=(0, 24, .15), amp=.035, seed=4, m=mat("water", (.012, .05, .065), .06, bump=.25, scale=14))
     for q in [q for q in o if q.name.startswith("Sphere")]: a = q.location.copy(); v = RNG.uniform(.9, 1.7); key(q, "location", [(t, (a.x, a.y, a.z - .3 + v * t - 4.9 * t * t if a.z - .3 + v * t - 4.9 * t * t > -.2 else -.3)) for t in np.arange(0, D + .3, .0333)])
-    cam(D, ((.30, -3.7, .62), (0, 0, .78)), ((.05, -3.0, .75), (0, 0, .92)), 40, (0, 0, .8), 5)
+    cam(D, ((.30, -3.7, .85), (0, 0, .82)), ((.05, -3.0, .95), (0, 0, .94)), 40, (0, 0, .8), 5)
 
 
 def golden():
@@ -508,23 +509,23 @@ def offering(D, close):
     slot = Vector((0, -1.65, top)); sv = mat("silver", (.78, .77, .74), .25, 1, bump=.3, scale=300, vary=.12); light("AREA", (-.7, -2.3, 1.7), slot, 11, (1, .70, .40), .18); light("AREA", (.8, -1.1, 1.5), slot, 5, (.55, .7, 1), .3); return slot, sv
 
 
-def drop(o, slot, t, h=.45, spin=9):
-    """Falls edge-on into the slot; gone inside the box afterwards."""
-    K, R = [], []
-    for u in np.arange(t - math.sqrt(2 * h / 9.8) - .04, t + .12, 1 / 60):
-        z = h - 4.9 * max(u - (t - math.sqrt(2 * h / 9.8)), 0) ** 2; K.append((u, tuple(slot + Vector((0, 0, max(z, -.25)))))); R.append((u, (math.radians(90), spin * (t - u) if u < t - .03 else 0, 0)))
+def drop(o, slot, t, h, spin, g):
+    """Falls edge-on into the slot in slow motion (g is the pull); gone inside the box afterwards."""
+    K, R, T = [], [], math.sqrt(2 * h / g); o.scale = (1.5,) * 3
+    for u in np.arange(t - T - .04, t + .5, 1 / 60):
+        z = h - g / 2 * max(u - (t - T), 0) ** 2; K.append((u, tuple(slot + Vector((0, 0, max(z, -.25)))))); R.append((u, (math.radians(90), spin * (t - u) if u < t - .03 else 0, 0)))
     key(o, "location", K); key(o, "rotation_euler", R)
 
 
 def s21a(D):
     slot, sv = offering(D, False)
     for i, (x, y) in enumerate(((-.17, .05), (-.12, -.03), (.14, .04), (.20, -.05), (-.24, -.06), (.25, .06), (-.155, .035), (.10, -.09))): o = coin(sv); o.location = slot + Vector((x, y, .001 + .0036 * (i == 6))); o.rotation_euler = (0, 0, i)
-    for i in range(4): o = coin(sv); drop(o, slot, .45 + i * (D - .5) / 4, .5, 7 + i)
+    for i in range(4): o = coin(sv); drop(o, slot, .45 + i * (D - .5) / 4, .45, 7 + i, 3)
     cam(D, (slot + Vector((.26, -.74, .20)), slot + Vector((.0, .10, .10))), (slot + Vector((.12, -.56, .17)), slot + Vector((0, .10, .08))), 40, slot, 4)
 
 
 def s21b(D):
-    slot, sv = offering(D, True); o = coin(sv); drop(o, slot, 1.02, 1.0, 6)
+    slot, sv = offering(D, True); o = coin(sv); drop(o, slot, 1.55, .30, 5, .75)
     cam(D, (slot + Vector((.05, -.50, .12)), slot + Vector((0, .02, .065))), (slot + Vector((.0, -.38, .095)), slot + Vector((0, .02, .055))), 42, slot + Vector((0, -.005, .01)), 5)
 
 
