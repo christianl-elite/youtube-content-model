@@ -54,7 +54,7 @@ python compose.py CLIPS mix.wav ea-nasir.mp4
 
 Only every second to sixth picture is rendered. `tween.py` moves each pixel along the movement Blender reports to make the ones between. `worker.sh CLIPS shot...` sets up a fresh Linux machine and does its share, so shots can be split over machines.
 
-To use your own recording, replace `voice.wav` and put the start and end of each phrase in `timing.json`. The cuts and captions follow; shots that became longer need `render.py` again.
+To use a recording, replace `voice.wav` and put the start and end of each phrase in `timing.json`. The cuts, captions and sound follow. Then run `python retime.py CLIPS FITTED` and give `FITTED` to `compose.py`: it stretches the finished clips to the new cuts, so nothing is rendered again. `timing_rendered.json` holds the voice timing the clips were made for; replace it too if you do render again.
 
 ## Not in Git
 

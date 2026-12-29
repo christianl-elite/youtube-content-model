@@ -5,7 +5,7 @@ from scipy.signal import fftconvolve, resample_poly
 HERE = pathlib.Path(__file__).parent
 sys.path.insert(0, str(HERE.parent / "31-never-say-sorry"))
 from make_mix import SR, boom, flt, pluck, put, t_
-from cuts import cuts, END
+from cuts import cuts, pace, END
 
 rng = np.random.default_rng(4)
 noise = lambda d: rng.normal(size=int(d * SR))
@@ -24,7 +24,7 @@ def sand(d): return flt(flt(noise(d), 5200), 1100, "high") * swell(d) ** .7 * .3
 def water(d): t = t_(d); return flt(noise(d), 480) * (.5 + .5 * np.sin(2 * np.pi * .8 * t)) ** 2 * swell(d) ** .5 * .5
 def ring(f=1900, d=1.4): t = t_(d); return sum(a * np.sin(2 * np.pi * f * r * t) * np.exp(-t * r / (d * .3)) for r, a in ((1, 1), (2.76, .4), (5.4, .15))) * .2 * np.minimum(t / .004, 1)
 def rise(d): t = t_(d); return sum(np.sin(2 * np.pi * f * t) for f in (73.4, 74.1, 110.2, 146.8)) * (t / d) ** 2.2 * np.minimum((d - t) / .06, 1) * .22
-def steps(d): o = np.zeros(int(d * SR)); [put(o, flt(noise(.12), 900) * np.exp(-t_(.12) / .025), i * .54 + .1, .5) for i in range(int(d / .54))]; return o
+def steps(d, gap): o = np.zeros(int(d * SR)); [put(o, flt(noise(.12), 900) * np.exp(-t_(.12) / .025), i * gap + .1, .5) for i in range(int(d / gap))]; return o
 
 
 def drum(low=True): f, d = (68, .32) if low else (175, .10); t = t_(.6); return np.sin(2 * np.pi * (f * t + 5 * (1 - np.exp(-t / .03)))) * np.exp(-t / d) * .8 + flt(noise(.6), 1100) * np.exp(-t / .012) * .5
@@ -59,9 +59,9 @@ if __name__ == "__main__":
     v = resample_poly(v, SR, sr); v = np.pad(v, (0, max(0, int(D * SR) - len(v))))[:int(D * SR)]; fx = np.zeros_like(v); on = lambda s: P[s][0]; ln = lambda s: P[s][1] - P[s][0]
     put(fx, boom(), 0, .55); put(fx, boom(), on("01b"), .35); put(fx, water(ln("02b") + ln("02c")), on("02b"), .8)
     for t, k in ((.12, 1), (.48, .92), (.86, 1.08), (1.30, .97)): put(fx, clank(k), on("04a") + t, .8)
-    put(fx, boom(), on("05c"), .5); put(fx, wind(ln("06a") + ln("06b") + ln("06c") + .5), on("06a"), .8); put(fx, steps(ln("06a")), on("06a"), .35); put(fx, steps(ln("06c")), on("06c"), .4)
-    for t in np.arange(.35, ln("07") - .05, .52): put(fx, press(), on("07") + t - .03, 1.0)
-    for i in range(int(ln("08a") / .20)): put(fx, press(), on("08a") + .05 + .2 * i, .75)
+    put(fx, boom(), on("05c"), .5); put(fx, wind(ln("06a") + ln("06b") + ln("06c") + .5), on("06a"), .8); put(fx, steps(ln("06a"), .54 * pace["06a"]), on("06a"), .35); put(fx, steps(ln("06c"), .54 * pace["06c"]), on("06c"), .4)
+    for t in np.arange(.35, ln("07") / pace["07"] - .05, .52): put(fx, press(), on("07") + (t - .03) * pace["07"], 1.0)
+    for i in range(int(ln("08a") / pace["08a"] / .20)): put(fx, press(), on("08a") + (.05 + .2 * i) * pace["08a"], .75)
     put(fx, scrape(.75), on("09b") + .3, .9); put(fx, wind(ln("11a") + .6), on("11a"), .9); put(fx, sand(ln("11b") * .9), on("11b"), 1.0); put(fx, rise(ln("11b")), on("11b"), .5)
     for s, f in (("12b", 1500), ("13a", 1700), ("13b", 1420)): put(fx, ring(f), on(s) + .1, .30)
     put(fx, rise(ln("14")), on("14"), .7); put(fx, ring(2350, 2.2), on("15") + .05, .55); put(fx, rise(ln("16a") + ln("16b") * .6), on("16a"), .5); put(fx, wind(ln("17b") + ln("17c")), on("17b"), .8)
