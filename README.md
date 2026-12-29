@@ -9,6 +9,7 @@ Plans faceless YouTube videos packaging first: research, concept, title and thum
 | `30-animation/31-never-say-sorry` | Episode one's 3D scenes, captions, sound and edit scripts, plus `covers.py` for covers |
 | `30-animation/34-ancient-history-covers` | Renders the ancient history covers in 3D, vertical and wide (see below) |
 | `30-animation/35-ea-nasir-short` | The Ea-nasir short: guide voice, 36 shots, in-between pictures, sound and captions (see below) |
+| `30-animation/37-zopyrus-short` | The Zopyrus short: 46 shots, guide voice and sound, using the scripts of 35 (see below) |
 | `40-data` | Packages, results, research snapshots and narration scripts |
 
 ## Commands
@@ -55,6 +56,21 @@ python compose.py CLIPS mix.wav ea-nasir.mp4
 Only every second to sixth picture is rendered. `tween.py` moves each pixel along the movement Blender reports to make the ones between. `worker.sh CLIPS shot...` sets up a fresh Linux machine and does its share, so shots can be split over machines.
 
 To use your own recording, replace `voice.wav` and put the start and end of each phrase in `timing.json`. The cuts and captions follow; shots that became longer need `render.py` again.
+
+## Rendering the Zopyrus short
+
+Run in `30-animation/37-zopyrus-short`. Rendering, in-between pictures, captions and end card are the scripts of `35-ea-nasir-short`; `env.sh` points them at this film.
+
+```
+. ./env.sh
+python narration.py MODEL_DIR                          # guide voice and timing.json; skip it when you use a recording
+python shots.py                                        # cuts and number of pictures to render
+KEYS=/tmp/zopyrus-keys bash $FILM/worker.sh CLIPS 01a 01b ...  # sets up the machine and renders shots into finished clips
+python sound.py mix.wav
+python $FILM/compose.py CLIPS mix.wav zopyrus.mp4
+```
+
+The injury is never shown: linen, cut hair and a dropped whip stand in for it, and shields and cloaks for the dead.
 
 ## Not in Git
 
