@@ -38,7 +38,7 @@ def s02b(D):
 
 def s02c(D):
     """Fourteen hundred crowns, counted: 35 rows of 40."""
-    world((.03, .03, .035), (.05, .04, .03), 1); m = marble((.42, .37, .30)); box((400, 400, .2), (0, 190, -.1), m, 0); src = [crown(.095, olive(c)) for c in ((.14, .19, .055), (.19, .20, .05), (.10, .15, .05))]
+    world((.45, .32, .20), (.95, .68, .40), .45); m = marble((.42, .37, .30)); box((400, 400, .2), (0, 190, -.1), m, 0); src = [crown(.095, olive(c)) for c in ((.14, .19, .055), (.19, .20, .05), (.10, .15, .05))]
     for i in range(35):
         for j in range(40):
             e = empty(((j - 19.5) * .27 + RNG.normal(0, .012), i * .27 - .9 + RNG.normal(0, .012), 0), RNG.uniform(0, 6))
@@ -282,7 +282,7 @@ def s11a(D):
     delphi(); cam(D, ((-1.9, -6.0, 1.3), (.7, 12, 5.4)), ((-.7, -4.0, 1.7), (.8, 12, 5.5)), 32, (1, 12, 4), 9)
 
 
-def shrine(D, pose, face={}, envoys=True, build=True):
+def shrine(D, pose, face={}, envoys=True, build=True, dome=False):
     """The inner room at Delphi: the priestess on her tripod above a glowing crack."""
     world((.012, .010, .014), (.02, .010, .008), 1); ground(14, stone((.20, .16, .13)), .015, 1.5, 200); box((14, .2, 8), (0, 3.6, 3), plaster((.17, .075, .05)), 0); s = stone((.30, .23, .18))
     for x in (-2.5, -1.45, 1.45, 2.5): column((x, 2.3, 0), 4.6, s, .26)
@@ -292,7 +292,7 @@ def shrine(D, pose, face={}, envoys=True, build=True):
     g = mat("glow", (1, .30, .06), 1, emit=9); P = [(q, -.62 + .10 * math.sin(q * 9) + .04 * math.sin(q * 23), .022) for q in np.linspace(-.95, .95, 40)]; V = [(x, y + sg * .035 * (1 - (x / .97) ** 2), zz) for sg in (-1, 1) for x, y, zz in P]; mesh("crack", V, [(i, i + 1, i + 41, i + 40) for i in range(39)], g, False)
     l = light("AREA", (0, -.62, .08), (0, -.55, 2), 26, (1, .36, .12), .8); r = np.random.default_rng(7); T = np.arange(0, D + .3, .13); key(l.data, "energy", [(t, 26 * r.uniform(.8, 1.15)) for t in T])
     light("AREA", (-1.6, -1.5, 2.9), (0, 0, 1.6), 46, (1, .72, .46), .5); light("AREA", (1.7, 1.0, 2.6), (0, 0, 1.6), 52, (.40, .52, 1), .6); light("SPOT", (0, .9, 4), (0, 3.4, 1.4), 320, (1, .42, .2), .4, angle=70)
-    poses = pose if isinstance(pose, list) else [pose]; faces = face if isinstance(face, list) else [face] * len(poses); both = list(zip(poses, faces)); mk = lambda q: priestess({**SEAT, **q[0]}, q[1])
+    poses = pose if isinstance(pose, list) else [pose]; faces = face if isinstance(face, list) else [face] * len(poses); both = list(zip(poses, faces)); mk = lambda q: priestess({**SEAT, **q[0]}, q[1], dome)
     f = moving(mk, both, [D * i / (len(both) - 1) for i in range(len(both))]) if len(both) > 1 else mk(both[0]); f.move((0, 0, z - f.at("root")[2] + .10)); return f
 
 
@@ -355,7 +355,7 @@ def s14b(D):
 
 def s14c(D):
     """Seen from behind the priestess: two small men waiting for an answer."""
-    shrine(D, {**HANDS, "neck01": (8, 0, 0)}); box((14, .2, 8), (0, -7.5, 3), plaster((.13, .07, .05)), 0); s = stone((.28, .21, .17))
+    shrine(D, {**HANDS, "neck01": (8, 0, 0)}, dome=True); box((14, .2, 8), (0, -7.5, 3), plaster((.13, .07, .05)), 0); s = stone((.28, .21, .17))
     for x in (-2.2, -1.2, 1.2, 2.2): column((x, -5.2, 0), 4.6, s, .24)
     for x, t, k, c in ((-.66, .16, 6, (.50, .43, .32)), (.66, -.16, 2, (.10, .15, .24))): man({**STAND, "head": (-14, 0, 0), "neck01": (-6, 0, 0)}, c, PLEA, .02, hair_mat(.35, .3) if k == 6 else None).move((x, -2.3, 0), t + math.pi)
     light("SPOT", (0, -1.4, 4.4), (0, -2.3, 1), 420, (1, .74, .48), .3, angle=40); light("SPOT", (0, -3.6, 4), (0, -7.4, 1.5), 300, (1, .42, .2), .4, angle=80)

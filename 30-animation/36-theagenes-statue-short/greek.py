@@ -226,10 +226,10 @@ def crown_on(f):
     f.objs += [leafy(P, N, olive()), path_tube(P, .003, mat("twig", (.16, .10, .05), .8), True)]
 
 
-def veil(f, m, low=.34):
+def veil(f, m, low=.34, dome=False):
     """A cloth over the head and shoulders, open at the face."""
     from mathutils import noise
-    dg = bpy.context.evaluated_depsgraph_get(); trees = [f.bvh()] + [BVHTree.FromObject(o, dg) for o in f.objs if o.name.startswith("outfit")]; h = f.at("head", 0); top = max(f.p[np.unique(f.faces), 2]) + .03; c = Vector((h[0], h[1] - .03, 0)); rows, n = [], 90
+    dg = bpy.context.evaluated_depsgraph_get(); trees = [f.bvh()] + [BVHTree.FromObject(o, dg) for o in f.objs if o.name.startswith("outfit")]; h = f.at("head", 0); top = max(f.p[np.unique(f.faces), 2]) + (.08 if dome else .03); c = Vector((h[0], h[1] - .03, 0)); rows, n = [], 90
     for i in range(34):
         s = i / 33; z = top - (top - (h[2] - low)) * s ** 1.25; open_ = 0 if s < .06 else math.radians(np.interp(s, (.06, .16, .45, 1), (8, 44, 40, 24))); r = []
         for j in range(n):
@@ -238,7 +238,11 @@ def veil(f, m, low=.34):
         rows.append((z, open_, r))
     K = np.array([r for _, _, r in rows])
     for _ in range(5): K[2:-1] = np.maximum(K[2:-1], (K[1:-2] + 2 * K[2:-1] + K[3:]) / 4); K[:, 1:-1] = np.maximum(K[:, 1:-1], (K[:, :-2] + 2 * K[:, 1:-1] + K[:, 2:]) / 4)
-    for i in range(8): K[i] = np.minimum(K[i], .128 * math.sqrt(1 - (1 - i / 8) ** 2))  # a rounded crown
+    if dome:  # seen from above and behind: round over the whole skull, no dips
+        K = np.maximum(K, .118)
+        for i, (z, _, _) in enumerate(rows): K[i] = np.minimum(K[i], .15 * math.sqrt(1 - max(0, 1 - (top - z) / .16) ** 2) + 9 * (top - z > .16))
+    else:
+        for i in range(8): K[i] = np.minimum(K[i], .128 * math.sqrt(1 - (1 - i / 8) ** 2))  # a rounded crown
     P = np.zeros((34, n, 3))
     for i, (z, open_, _) in enumerate(rows):
         a = -math.pi / 2 + open_ + (TAU - 2 * open_) * np.arange(n) / (n - 1); k = K[i] + .022 * min(1, i / 3) + .001 + .016 * (i / 33) * np.sin(a * 13 + 1.5 * np.sin(a * 3) + i * .05); P[i] = np.stack([c.x + k * np.cos(a), c.y + k * np.sin(a), np.full(n, z)], -1)
@@ -248,8 +252,8 @@ def veil(f, m, low=.34):
 SEAT = {"upperleg01.L": (-78, 0, 7), "upperleg01.R": (-78, 0, -7), "lowerleg01.L": (76, 0, 0), "lowerleg01.R": (76, 0, 0)}
 
 
-def priestess(pose, extra={}):
-    f = robed({**WOMAN, **extra}, pose, (.42, .36, .28), 0, False, skin="young_caucasian_female", eyes="grey"); f.hair(16000, SCALP, .03, hair_mat(.85), curl=.003); veil(f, cloth("veil", (.30, .035, .03))); return f
+def priestess(pose, extra={}, dome=False):
+    f = robed({**WOMAN, **extra}, pose, (.42, .36, .28), 0, False, skin="young_caucasian_female", eyes="grey"); f.hair(16000, SCALP, .03, hair_mat(.85), curl=.003); veil(f, cloth("veil", (.30, .035, .03)), dome=dome); return f
 
 
 # ---------- whip and ropes ----------
