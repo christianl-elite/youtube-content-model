@@ -61,8 +61,9 @@ def moving(build, poses, times, bone="head"):
         if p is not poses[-1]: stage.RNG.bit_generator.state = state
     f = figs[0]
     I = H.BONES[bone]; A = B4(f.mats[I], f.frame)
+    last, h = Matrix.Identity(4), Vector(f.at(bone))
     for k, g in enumerate(figs[1:], 1):
-        M = B4(g.mats[I], g.frame) @ np.linalg.inv(A)
+        m = Matrix((B4(g.mats[I], g.frame) @ np.linalg.inv(A)).tolist())
         for o, q in zip(f.objs, g.objs):
             if o.type == "MESH" and len(o.data.vertices) == len(q.data.vertices):
                 if not o.data.shape_keys: o.shape_key_add(name="base")
@@ -71,9 +72,11 @@ def moving(build, poses, times, bone="head"):
                 for t, v in steps: s.value = v; s.keyframe_insert("value", frame=frame(t))
                 [setattr(z, "interpolation", "LINEAR") for l in o.data.shape_keys.animation_data.action.layers for st in l.strips for b in st.channelbags for c in b.fcurves for z in c.keyframe_points]
             elif o.type != "MESH":
-                m = Matrix(M.tolist())
-                if k == 1: key_matrix(o, times[0], Matrix.Identity(4))
-                key_matrix(o, times[k], m); linear(o)
+                for i in range(k > 1, 7):  # turn about the bone, not about the floor, or hair leaves the head between two poses
+                    r = i / 6; q = last.to_quaternion().slerp(m.to_quaternion(), r)
+                    key_matrix(o, times[k - 1] + (times[k] - times[k - 1]) * r, Matrix.Translation((last @ h).lerp(m @ h, r) - q @ h) @ q.to_matrix().to_4x4())
+                linear(o)
+        last = m
         for q in g.objs: bpy.data.objects.remove(q)
     return f
 
