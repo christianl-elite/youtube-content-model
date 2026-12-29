@@ -333,7 +333,7 @@ def fire(at, s, D, power=60, tongues=9, seed=3):
     r = np.random.default_rng(seed); m = bpy.data.materials.new("fire"); m.use_nodes = True; n, l = m.node_tree.nodes, m.node_tree.links; n.clear()
     o, mx, tr, em, lw, co, sx, ra = [n.new("ShaderNode" + k) for k in ("OutputMaterial", "MixShader", "BsdfTransparent", "Emission", "LayerWeight", "TexCoord", "SeparateXYZ", "ValToRGB")]
     lw.inputs["Blend"].default_value = .35; l.new(lw.outputs["Facing"], mx.inputs[0]); l.new(em.outputs[0], mx.inputs[1]); l.new(tr.outputs[0], mx.inputs[2]); l.new(mx.outputs[0], o.inputs[0]); l.new(co.outputs["Generated"], sx.inputs[0]); l.new(sx.outputs["Z"], ra.inputs[0]); l.new(ra.outputs[0], em.inputs[0])
-    ra.color_ramp.elements[0].color, ra.color_ramp.elements[1].color = (1, .62, .20, 1), (1, .16, .02, 1); em.inputs[1].default_value = 2.4
+    ra.color_ramp.elements[0].color, ra.color_ramp.elements[1].color = (1, .40, .06, 1), (1, .09, .008, 1); em.inputs[1].default_value = 1.5
     T = np.arange(0, D + .3, .1); S = np.linspace(0, 1, 14); a = np.linspace(0, TAU, 13)
     for i in range(tongues):
         b = r.normal(0, .16, 2) * s; h0, ph, w0 = s * r.uniform(.45, 1), r.uniform(0, 9), s * r.uniform(.07, .13)
