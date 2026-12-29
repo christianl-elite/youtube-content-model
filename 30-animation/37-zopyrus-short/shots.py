@@ -347,12 +347,13 @@ def s06c(D):
 def s06d(D):
     """A whip dropped in the lamplight."""
     world((.012, .014, .02), (.018, .012, .008), 1); ground(4, plaster((.28, .18, .105)), .006, 3); lt = mat("leather", (.085, .035, .018), .42, bump=.5, scale=140, vary=.3)
-    path_tube([((.085 + .017 * a / 6.28) * math.cos(a) + .02, (.085 + .017 * a / 6.28) * math.sin(a) + .02, .010 + .004 * math.sin(a * 2.3) + .0022 * a) for a in np.linspace(0, 6.2832 * 2.8, 90)], .0065, lt)
-    a = 6.2832 * 2.8; e = Vector(((.085 + .0476) * math.cos(a) + .02, (.085 + .0476) * math.sin(a) + .02, .05)); path_tube([e, e + Vector((.03, .06, -.02)), e + Vector((-.06, .13, -.035)), e + Vector((-.14, .12, -.035))], .0065, lt); path_tube([e + Vector((-.13, .121, -.034)), e + Vector((-.2, .11, -.032)), e + Vector((-.33, .06, -.032))], .0125, mat("grip", (.05, .022, .012), .5, bump=.8, scale=90))
+    coil = [Vector(((.085 + .017 * a / 6.28) * math.cos(a) + .02, (.085 + .017 * a / 6.28) * math.sin(a) + .02, .0085 + .0015 * math.sin(a * 2.3) + .0002 * a)) for a in np.linspace(0, 6.2832 * 2.6, 84)]; e = coil[-1]
+    path_tube([*coil, e + Vector((-.035, -.045, -.002)), e + Vector((-.01, -.10, -.003)), e + Vector((.05, -.125, .000)), e + Vector((.12, -.12, .003))], .0065, lt); path_tube([e + Vector((.11, -.121, .003)), e + Vector((.17, -.118, .004)), e + Vector((.29, -.09, .003))], .0125, mat("grip", (.05, .022, .012), .5, bump=.8, scale=90))
+    for q, r in ((coil[0], .0075), (e + Vector((.11, -.121, .003)), .0135), (e + Vector((.29, -.09, .003)), .0135)): bpy.ops.mesh.primitive_uv_sphere_add(radius=r, location=q); bpy.context.object.data.materials.append(lt)  # closed ends
     w = mat("robe", WINE, .92, bump=.3, scale=220, vary=.18); from mathutils import noise  # his robe, thrown down beside it
-    G = np.linspace(-.5, .5, 160); V = [(x + .12, y + .52, -.002 + (.012 + .05 * abs(noise.fractal(Vector((x * 3, y * 5, 2)), 1, 2, 3))) * min(1, (y + .5) * 9)) for y in G for x in G]; q = np.arange(160 * 160).reshape(160, 160); mesh("cloth", V, np.stack([q[:-1, :-1], q[:-1, 1:], q[1:, 1:], q[1:, :-1]], -1).reshape(-1, 4), w)
+    G = np.linspace(-.5, .5, 160); V = [(x + .12, y + .70, -.002 + (.012 + .05 * abs(noise.fractal(Vector((x * 3, y * 5, 2)), 1, 2, 3))) * min(1, (y + .5) * 9)) for y in G for x in G]; q = np.arange(160 * 160).reshape(160, 160); mesh("cloth", V, np.stack([q[:-1, :-1], q[:-1, 1:], q[1:, 1:], q[1:, :-1]], -1).reshape(-1, 4), w)
     l = light("AREA", (-.7, .3, .5), (0, 0, 0), 8, (1, .60, .30), .18); key(l, "location", [(0, (-.75, .1, .40)), (D, (-.55, .45, .55))]); light("AREA", (.8, .4, .8), (0, 0, 0), 6, (.4, .58, 1), .4)
-    cam(D, ((.06, -.52, .46), (0, .05, .02)), ((.0, -.42, .38), (0, .05, .02)), 44, (0, 0, .03), 4)
+    cam(D, ((.06, -.52, .46), (0, .05, .02)), ((.0, -.42, .38), (0, .05, .02)), 40, (0, 0, .03), 4)
 
 
 def s07a(D):
