@@ -43,20 +43,20 @@ def expose(folder):
     return p
 
 
-if __name__ == "__main__":
+def speak(lines, say, script, folder, here):
+    """Writes voice.wav and timing.json into here."""
     import onnxruntime as ort
     from kokoro_onnx.tokenizer import Tokenizer
     flat = lambda s: re.sub(r"\s+", " ", s).strip()
-    assert flat(" ".join(p for l in LINES for p, _ in l)) == flat(SCRIPT.read_text()), "phrases differ from the script"
-    folder = pathlib.Path(sys.argv[1])
+    assert flat(" ".join(p for l in lines for p, _ in l)) == flat(script.read_text()), "phrases differ from the script"
     net, tok = ort.InferenceSession(str(expose(folder)), providers=["CPUExecutionProvider"]), Tokenizer()
     style = np.load(folder / "voices-v1.0.bin")[VOICE]
 
     def word(w):
         bare = re.sub(r'[".,?!]', "", w)
-        return SAY.get(bare) or tok.phonemize(bare, "en-gb").strip()
+        return say.get(bare) or tok.phonemize(bare, "en-gb").strip()
     out, timing, t = [], [], 0
-    for i, line in enumerate(LINES, 1):
+    for i, line in enumerate(lines, 1):
         k = 0
         while k < len(line):  # speak up to the next pause in one breath, so the melody runs on
             e = next(j for j in range(k, len(line)) if line[j][1])
@@ -81,7 +81,11 @@ if __name__ == "__main__":
             out += [clip, np.zeros(int(line[e][1] * PACE * SR))]; t += (len(clip) + len(out[-1])) / SR
             k = e + 1
     v = np.concatenate(out); v *= .11 / np.sqrt((v[np.abs(v) > .01] ** 2).mean())
-    sf.write(HERE / "voice.wav", v, SR)
-    (HERE / "timing.json").write_text(json.dumps(timing, ensure_ascii=False).replace("], [", "],\n ["))
+    sf.write(here / "voice.wav", v, SR)
+    (here / "timing.json").write_text(json.dumps(timing, ensure_ascii=False).replace("], [", "],\n ["))
     for r in timing: print(f"{r[0]:2d} {r[2]:6.2f} {r[3] - r[2]:.2f} {r[1]}")
     print("total", round(t, 2))
+
+
+if __name__ == "__main__":
+    speak(LINES, SAY, SCRIPT, pathlib.Path(sys.argv[1]), HERE)
