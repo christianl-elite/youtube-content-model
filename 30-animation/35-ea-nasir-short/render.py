@@ -8,7 +8,7 @@ import bpy
 import motion, shots
 from stage import reset
 
-SIZE, SAMPLES = [int(os.environ.get("SCALE", 100)) * q // 100 for q in (1080, 1920)], 16  # SCALE=33 makes a quick motion test
+SIZE, SAMPLES = [int(os.environ.get("SCALE", 100)) * q // 100 for q in (1080, 1920)], int(os.environ.get("SAMPLES", 16))  # SCALE=33 makes a quick motion test; compose.py enlarges clips made below 100
 
 
 def setup(still):

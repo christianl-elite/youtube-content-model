@@ -43,7 +43,7 @@ if __name__ == "__main__":
     grain = [r.normal(0, 2.2, (HGT, W, 1)).astype("f4") for _ in range(9)]
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{HGT}", "-r", "30", "-i", "-", "-i", wav, "-vf", "scale=out_color_matrix=bt709", "-c:v", "libx264", "-crf", "18", "-maxrate", "16M", "-bufsize", "32M", "-preset", "medium", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     for sid, a, b in cuts():
-        p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", f"{clips}/{sid}.mp4", "-vf", "scale=in_color_matrix=bt709", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", f"{clips}/{sid}.mp4", "-vf", f"scale={W}:{HGT}:flags=lanczos:in_color_matrix=bt709", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
         for f in range(a, b):
             raw = p.stdout.read(W * HGT * 3); assert len(raw) == W * HGT * 3, f"{sid} is too short"
             im = np.frombuffer(raw, "u1").reshape(HGT, W, 3) * vig + grain[f % 9]
